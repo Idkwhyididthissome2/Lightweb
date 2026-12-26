@@ -27,218 +27,65 @@ An SSS (also known as a Side Side Side) Triangle is a triangle with three sides 
 <p>
 Typically a math problem for a SSS triangle is to find all the missing angles in the triangle. In this case we use the angle version of the law of cosines formula…
 </p>
-
-<br><br>
-<math>
-<mo>cos(A) =&nbsp;</mo>
-<mfrac>
-<mrow>
-<msup><mn>b</mn><mi>2</mi></msup>
-<mo>&nbsp;+</mo>
-<msup><mn>c</mn><mi>2</mi></msup>
-<mo>&nbsp;-</mo>
-<msup><mn>a</mn><mi>2</mi></msup>
-</mrow>
-<mrow>
-<msup><mn>2bc</mn></msup>
-</mrow>
-</mfrac>
-</math><br><br>
-<math>
-<mo>cos(B) =&nbsp;</mo>
-<mfrac>
-<mrow>
-<msup><mn>c</mn><mi>2</mi></msup>
-<mo>&nbsp;+</mo>
-<msup><mn>a</mn><mi>2</mi></msup>
-<mo>&nbsp;-</mo>
-<msup><mn>b</mn><mi>2</mi></msup>
-</mrow>
-<mrow>
-<msup><mn>2ac</mn></msup>
-</mrow>
-</mfrac>
-</math><br><br>
-<math>
-<mo>cos(C) =&nbsp;</mo>
-<mfrac>
-<mrow>
-<msup><mn>a</mn><mi>2</mi></msup>
-<mo>&nbsp;+</mo>
-<msup><mn>b</mn><mi>2</mi></msup>
-<mo>&nbsp;-</mo>
-<msup><mn>c</mn><mi>2</mi></msup>
-</mrow>
-<mrow>
-<msup><mn>2ab</mn></msup>
-</mrow>
-</mfrac>
-</math><br><br>
+	<mathJax>
+		$$ cos(A) = \frac{b^2 + c^2 - a^2}{2bc} $$
+		$$ cos(B) = \frac{c^2 + a^2 - b^2}{2ac} $$
+		$$ cos(C) = \frac{a^2 + b^2 - c^2}{2ab} $$
+	</mathJax>
 <p>
 Let's say we want to solve ∠a first. We just plug in all the side lengths into the formula…
 </p>
-
-<math>
-<mo>cos(A) =&nbsp;</mo>
-<mfrac>
-<mrow>
-<msup><mn>18</mn><mi>2</mi></msup>
-<mo>&nbsp;+</mo>
-<msup><mn>13</mn><mi>2</mi></msup>
-<mo>&nbsp;-</mo>
-<msup><mn>9</mn><mi>2</mi></msup>
-</mrow>
-<mrow>
-<msup><mn>2(13)(18)</mn></msup>
-</mrow>
-</mfrac>
-</math><br><br>
-<math>
-<mo>cos(A) =&nbsp;</mo>
-<mfrac>
-<mrow>
-<msup><mn>324</mn></msup>
-<mo>&nbsp;+</mo>
-<msup><mn>169</mn></msup>
-<mo>&nbsp;-</mo>
-<msup><mn>81</mn></msup>
-</mrow>
-<mrow>
-<msup><mn>468</mn></msup>
-</mrow>
-</mfrac>
-</math><br><br>
-<math>
-<mo>cos(A) =&nbsp;</mo>
-<mfrac>
-<mrow>
-<msup><mn>493</mn></msup>
-<mo>&nbsp;-</mo>
-<msup><mn>81</mn></msup>
-</mrow>
-<mrow>
-<msup><mn>468</mn></msup>
-</mrow>
-</mfrac>
-</math><br><br>
-<math>
-<mo>cos(A) =&nbsp;</mo>
-<mfrac>
-<mrow>
-<msup><mn>412</mn></msup>
-</mrow>
-<mrow>
-<msup><mn>468</mn></msup>
-</mrow>
-</mfrac>
-</math><br><br>
-<math>
-<mo>cos(A) =&nbsp;</mo>
-<mfrac>
-<mrow>
-<msup><mn>0.88</mn></msup>
-</mrow>
-</math><br><br>
-
+	<mathJax>
+		$$ cos(A) = \frac{18^2 + 13^2 - 9^2}{2(13)(18)} $$
+		$$ \rightarrow \frac{324 + 169 - 81}{468} $$
+		$$ \rightarrow \frac{493 - 81}{468} $$
+		$$ \rightarrow \frac{412}{468} $$
+		$$ cos(A) = 0.88 $$
+	</mathJax>
 <p>
 Then to find the angle, we use arc cosine which is basically the inverse of cosine and replace it with cos(A)...
 </p>
-
-<example>arccos(x) = cos-1(x)</example>
-<example>cos(A) = 0.88</example>
-<example>arccos(0.88) = 0.494 ≈ 0.49 </example>
+	<mathJax>
+		$$ arccos(x) = cos^{-1}(x) $$
+		$$ cos(A) = 0.88 $$
+		$$ arccos(0.88) = 0.494 ≈ 0.49 $$
+	</mathJax>
 <p>
 Now by using a calculator, the arc cosine of 0.88 is 0.49. But this answer is in radians which is approximately 57.3. So we must multiply 0.49 with 57.3…
 </p>
-
-<example>arccos(0.88) = (0.49 * 57.3)&deg;</example>
-<example>= 28.077°</example>
+	<mathJax>
+		$$ arccos(0.88) = (0.49 * 57.3)° $$
+		$$ \angle A = 28.077° $$
+	</mathJax>
 <p>
-So ∠A is 87.1 degrees…
+So ∠A is around 28 degrees…
 </p>
 
 <img src='../Images/SolveTrigFunc.img2.png'>
 <p>
 We can use the angle form of the law of cosines formula to find the remaining two unknown angles…<br><br>
 </p>
-
-<math>
-<mo>cos(B) =&nbsp;</mo>
-<mfrac>
-<mrow>
-<msup><mn>18</mn><mi>2</mi></msup>
-<mo>&nbsp;+</mo>
-<msup><mn>9</mn><mi>2</mi></msup>
-<mo>&nbsp;-</mo>
-<msup><mn>13</mn><mi>2</mi></msup>
-</mrow>
-<mrow>
-<msup><mn>2(18)(9)</mn></msup>
-</mrow>
-</mfrac>
-</math><br><br>
-<math>
-<mo>cos(B) =&nbsp;</mo>
-<mfrac>
-<mrow>
-<msup><mn>324</mn></msup>
-<mo>&nbsp;+</mo>
-<msup><mn>81</mn></msup>
-<mo>&nbsp;-</mo>
-<msup><mn>169</mn></msup>
-</mrow>
-<mrow>
-<msup><mn>324</mn></msup>
-</mrow>
-</mfrac>
-</math><br><br>
-<math>
-<mo>cos(B) =&nbsp;</mo>
-<mfrac>
-<mrow>
-<msup><mn>405</mn></msup>
-<mo>&nbsp;-</mo>
-<msup><mn>169</mn></msup>
-</mrow>
-<mrow>
-<msup><mn>324</mn></msup>
-</mrow>
-</mfrac>
-</math><br><br>
-<math>
-<mo>cos(B) =&nbsp;</mo>
-<mfrac>
-<mrow>
-<msup><mn>236</mn></msup>
-</mrow>
-<mrow>
-<msup><mn>324</mn></msup>
-</mrow>
-</mfrac>
-</math><br><br>
-<math>
-<mo>cos(B) =&nbsp;</mo>
-<mfrac>
-<mrow>
-<msup><mn>0.728</mn></msup>
-</mrow>
-</math><br><br>
-<math>
-<mo>arccos(0.728) =&nbsp;0.755</mo>
-</math><br><br>
+	<mathJax>
+		$$ cos(B) = \frac{18^2 + 9^2 - 13^2}{2(18)(19)} $$
+		$$ \rightarrow \frac{324 + 81 - 169}{324} $$
+		$$ \rightarrow \frac{236}{324} $$
+		$$ cos(B) = 0.728 $$
+		$$ arccos(B) = 0.755 $$
+	</mathJax>
 <p>
 Now by using a calculator, the arc cosine of 0.0534 is 1.52. But this answer is in radians which is approximately 57.3. So we must multiply 1.52 with 57.3…
 </p>
-
-<example>arccos(0.728) = (0.755 * 57.3)&deg;</example>
-<example>= 43.26°</example>
-<example>B = 43.26°</example>
+	<mathJax>
+		$$ arccos(B) = (0.755 * 57.3)^\circ $$
+		$$ \angle B = 43.26^\circ $$
+	</mathJax>
 <p>
 ∠B is 45.2° which can give us the final angle since a triangles interior angles adds up to 180…
 </p>
-
-<example>28 + 45.2 = 73.2</example>
-<example>180 - 73.2 = 106.8</example>
+	<mathJax>
+		$$ 28 + 45.2 = 73.2 $$
+		$$ 180 - 73.2 = 106.8 $$
+	</mathJax>
 <p>
 So the angles are 108.426°, 45.26°, and 28.077°… 
 </p>
@@ -258,78 +105,28 @@ An SSA triangle is a triangle that has two sides and an angle NOT IN BETWEEN the
 <p>
 Take note that the angle in this triangle isn’t in between side B and C. A common problem would be to solve the whole triangle. To do this we would have to use The Law of Sines to complete the triangle…
 </p>
-
-<br><br><math display="block">
-  <mrow>
-    <mfrac>
-      <mi>Sin(A)</mi>
-      <mrow>
-        <mo>a</mo>
-      </mrow>
-    </mfrac>
-    <mo>=</mo>
-    <mfrac>
-      <mi>Sin(B)</mi>
-      <mrow>
-        <mo>b</mo>
-      </mrow>
-    </mfrac>
-    <mo>=</mo>
-    <mfrac>
-      <mi>Sin(C)</mi>
-      <mrow>
-        <mo>c</mo>
-      </mrow>
-    </mfrac>
-  </mrow>
-</math><br><br>
-<math>
-  <mrow>
-    <mfrac>
-      <mi>Sin(C)</mi>
-      <mrow>
-        <mo>c</mo>
-      </mrow>
-    </mfrac>
-    <mo>=</mo>
-    <mfrac>
-      <mi>Sin(B)</mi>
-      <mrow>
-        <mo>b</mo>
-      </mrow>
-    </mfrac>
-</math><br><br>
+	<mathJax>
+		$$ \frac{Sin(A)}{a} =  \frac{Sin(B)}{b} =  \frac{Sin(C)}{c} $$
+	</mathJax>
 <p>
 So we take ∠B and side b to find ∠C…
 </p>
-
-<math>
-  <mrow>
-    <mfrac>
-      <mi>Sin(C)</mi>
-      <mrow>
-        <mo>9</mo>
-      </mrow>
-    </mfrac>
-    <mo>=</mo>
-    <mfrac>
-      <mi>Sin(43&deg;)</mi>
-      <mrow>
-        <mo>8</mo>
-      </mrow>
-    </mfrac>
-</math><br><br>
+	<mathJax>
+		$$ \frac{Sin(C)}{9} =  \frac{Sin(43^\circ)}{8}$$
+	</mathJax>
 <p>
 Next we multiply both sides by 9…
 </p>
-
-<example>Sin(C) = Sin(43°) * 1.125 = 0.767</example>
-<example>Sin(C) = 0.767</example>
+	<mathJax>
+		$$ Sin(C) = Sin(43°) * 1.125 = 0.767 $$
+		$$ Sin(C) = 0.767 $$
+	</mathJax>
 <p>
 Next we use the inverse of arcsin of what Sin(C) is equal to…
 </p>
-
-<example>Arcsin(0.767) = 0.874 radians = 50.08°  ≈ 50.1°</example>
+	<mathJax>
+		$$ arcsin(0.767) = 0.874 \text{ rad} = 50.08° ≈ 50.1° $$
+	</mathJax>
 <p>
 So ∠C is 50.1°…
 </p>
@@ -338,7 +135,9 @@ So ∠C is 50.1°…
 <p>
 And we can subtract 180 by the sum of the two angles to find the third angle…
 </p>
-<example>180° - 93.1° = 86.9° </example>
+	<mathJax>
+		$$ 180^\circ - 93.1^\circ = 86.9^\circ $$
+	</mathJax>
 <p>
 So ∠A is 86.9°…
 </p>
@@ -347,147 +146,47 @@ So ∠A is 86.9°…
 <p>
 We can also find side a by doing the opposite of what we just did to find the angles…
 </p>
-
-<br><br><math display="block">
-  <mrow>
-    <mfrac>
-      <mi>a</mi>
-      <mrow>
-        <mo>sin</mo><mi>A</mi>
-      </mrow>
-    </mfrac>
-    <mo>=</mo>
-    <mfrac>
-      <mi>b</mi>
-      <mrow>
-        <mo>sin</mo><mi>B</mi>
-      </mrow>
-    </mfrac>
-    <mo>=</mo>
-    <mfrac>
-      <mi>c</mi>
-      <mrow>
-        <mo>sin</mo><mi>C</mi>
-      </mrow>
-    </mfrac>
-  </mrow>
-</math>
-<br><br><math display="block">
-  <mrow>
-    <mfrac>
-      <mi>a</mi>
-      <mrow>
-        <mo>sin</mo><mi>(86.9&deg;)</mi>
-      </mrow>
-    </mfrac>
-    <mo>=</mo>
-    <mfrac>
-      <mi>9</mi>
-      <mrow>
-        <mo>sin</mo><mi>(50.1&deg;)</mi>
-      </mrow>
-    </mfrac>
-  </mrow>
-</math>
-<br><br><math display="block">
-  <mrow>
-    <mfrac>
-      <mi>a</mi>
-      <mrow>
-        <mo>0.999</mi>
-      </mrow>
-    </mfrac>
-    <mo>=</mo>
-    <mfrac>
-      <mi>9</mi>
-      <mrow>
-        <mo>0.767</mi>
-      </mrow>
-    </mfrac>
-  </mrow>
-</math>
-<br><br><math display="block">
-  <mrow>
-	<mi>a</mi>
-	<mo>=&nbsp;</mo>
-    <mfrac>
-
-	<mfrac>
-      <mi>9</mi>
-      <mrow>
-        <mo>0.767</mi>
-      </mrow>
-	 </mfrac>
-	 <mrow>
-        <mo>0.999</mi>
-      </mrow>
-    </mfrac>
-    <mo>=</mo>
-    <mn>11.72</mn>
-  </mrow>
-</math><br><br>
+	<mathJax>
+		$$ \frac{a}{sin(A)} = \frac{b}{sin(B)} = \frac{c}{sin(C)} $$
+		$$ \frac{a}{sin(86.9^\circ)} = \frac{9}{sin(50.1^\circ)} $$
+		$$ \frac{a}{0.999} = \frac{9}{0.767} $$
+		$$ a = \frac{\frac{9}{0.767}}{0.999} = 11.72 $$
+	</mathJax>
 <p>
 The SSA triangle is complete but that doesn’t mean that all SSA triangles are solved this way. When an SSA triangle has one, two or no solutions. This is called an ambiguous case. It is caused through acute triangles having an alternate obtuse triangle. So by looking back at when we calculated the arcsin of ∠C, we can subtract 180 by it to find the other alternate angles…
 </p>
-
-<example>180° - 50.1° = 129.9°</example>
+	<mathJax>
+		$$ 180^\circ - 50.1^\circ = 129.9^\circ $$
+	</mathJax>
 <p>
 So ∠C can be 129.9°. And by subtracting both 129.9° and ∠B which is 43°, we can find ∠A…
 </p>
-
-<example>180° - 129.9° - 43° = 7.1°</example>
+	<mathJax>
+		$$ 180^\circ  - 129.9^\circ  - 43^\circ  = 7.1^\circ $$
+	</mathJax>
 <p>
 So ∠A can be 7.1°…
 </p>
-
-<example>C = 129.9°, A = 86.9°, a = 11.72</example>
-<example>C = 50.1°, A = 7.1°, a = </example>
+	<mathJax>
+		$$ C = 129.9^\circ, A = 86.9^\circ, a = 11.72 $$
+		$$ C = 50.1^\circ, A = 7.1^\circ, a = $$
+	</mathJax>
 <p>
 And side a can be solved again…
 </p>
-
-<br><br><math display="block">
-  <mrow>
-    <mfrac>
-      <mi>a</mi>
-      <mrow>
-        <mo>sin</mo><mi>A</mi>
-      </mrow>
-    </mfrac>
-    <mo>=</mo>
-    <mfrac>
-      <mi>b</mi>
-      <mrow>
-        <mo>sin</mo><mi>B</mi>
-      </mrow>
-    </mfrac>
-  </mrow>
-</math>
-<br><br><math display="block">
-  <mrow>
-    <mfrac>
-      <mi>a</mi>
-      <mrow>
-        <mo>sin</mo><mi>(7.1&deg;)</mi>
-      </mrow>
-    </mfrac>
-    <mo>=</mo>
-    <mfrac>
-      <mi>b</mi>
-      <mrow>
-        <mo>sin</mo><mi>(50.1&deg;)</mi>
-      </mrow>
-    </mfrac>
-  </mrow>
-</math>
-<example>a = (sin(7.1°)* 9) / sin(50.1°)</example>
-<example>a = 1.45</example>
+	<mathJax>
+		$$ \frac{a}{sin(A)} = \frac{b}{sin(B)} $$
+		$$ \frac{a}{sin(7.1^\circ)} = \frac{b}{sin(50.1^\circ)} $$
+		$$ \overline{a} = \frac{sin(7.1^\circ) * 9}{sin(50.1^\circ)} $$
+		$$ \overline{a} = 1.45 $$
+	</mathJax>
 <p>
 So side a is 1.45…
 </p>
-
-<example>C = 129.9°, A = 86.9°, a = 11.72</example>
-<example>C = 50.1°, A = 7.1°, a = 1.45</example>
+	<mathJax>
+		$$ C = 129.9°, A = 86.9°, a = 11.72 $$
+		$$ C = 50.1°, A = 7.1°, a = 1.45 $$
+	</mathJax>
 <h3>SAS Triangles (Side Angle Side)</h3>
 <p>
 SAS triangles are triangles with two sides and an angle in between of the sides are known like this example…
@@ -497,84 +196,14 @@ SAS triangles are triangles with two sides and an angle in between of the sides 
 <p>
 In this example sides a, c and angle B are known. To find out the unknown side’s length (in this example side b is known) we use The Law of Cosines…
 </p>
-
-<math>
-  <mrow>
-    <mi>b</mi>
-    <mo>=</mo>
-    <msqrt>
-      <mrow>
-        <msup><mi>a</mi><mn>2</mn></msup>
-        <mo>+</mo>
-        <msup><mi>c</mi><mn>2</mn></msup>
-        <mo>-</mo>
-        <mn>2</mn><mi>a</mi><mi>c</mi>
-        <mo>&#x2061;</mo>
-        <mo>cos</mo><mo>(</mo><mi>B</mi><mo>)</mo>
-      </mrow>
-    </msqrt>
-  </mrow>
-</math><br>
-<math>
-  <mrow>
-    <mi>b</mi>
-    <mo>=</mo>
-    <msqrt>
-      <mrow>
-        <msup><mi>20</mi><mn>2</mn></msup>
-        <mo>+</mo>
-        <msup><mi>25</mi><mn>2</mn></msup>
-        <mo>-</mo>
-        <mn>2</mn><mi>(20)</mi><mi>(25)</mi>
-        <mo>&#x2061;</mo>
-        <mo>cos</mo><mo>(</mo><mi>45.6&deg;</mi><mo>)</mo>
-      </mrow>
-    </msqrt>
-  </mrow>
-</math><br>
-<math>
-  <mrow>
-    <mi>b</mi>
-    <mo>=</mo>
-    <msqrt>
-      <mrow>
-        <msup><mi>400</mi></msup>
-        <mo>+</mo>
-        <msup><mi>625</mi></msup>
-        <mo>-</mo>
-        <mn>1000 * </mn>
-        <mo>&#x2061;</mo>
-        <mo>0.699</mo>
-      </mrow>
-    </msqrt>
-  </mrow>
-</math><br>
-<math>
-  <mrow>
-    <mi>b</mi>
-    <mo>=</mo>
-    <msqrt>
-      <mrow>
-        <msup><mi>1025</mi></msup>
-        <mo>-</mo>
-        <mn>699</mn>
-        <mo>&#x2061;</mo>
-      </mrow>
-    </msqrt>
-  </mrow>
-</math><br>
-<math>
-  <mrow>
-    <mi>b</mi>
-    <mo>=</mo>
-    <msqrt>
-      <mrow>
-        <msup><mi>326</mi></msup>
-      </mrow>
-    </msqrt>
-  </mrow>
-</math>
-<example>b = &radic;325.4 = 18.038</example>
+	<mathJax>
+		$$ b = \sqrt{a^2 + b^2 - 2ac * cos(B)} $$
+		$$ b = \sqrt{20^2 + 25^2 - 2(20)(25) * cos(45.6^\circ)} $$
+		$$ b = \sqrt{400 + 625 - 1000 * 0.699} $$
+		$$ b = \sqrt{1025 - 699} $$
+		$$ b = \sqrt{326} $$
+		$$ b = 18.038 $$
+	</mathJax>
 <p>
 Side b is 18.038…
 </p>
@@ -583,15 +212,13 @@ Side b is 18.038…
 <p>
 Next we use The Law of Sines to find the remaining two unknown angles…
 </p>
-
-<example>sin(A) / 20 = sin(B) / 18</example>
-<example>sin(A) = (sin(45.6°) * 20) / 18</example>
-<example>sin(A) = 0.794</example>
-<example>arcsin(0.794) = 0.917</example>
-<example>0.917 * 57.3 = 52.544</example>
-
-<example>180 - 45.6 - 52.544 = 81.856</example>
-<example>A = 52.544°, B = 81.856°</example>
+	<mathJax>
+		$$ \frac{sin(A)}{20} = \frac{sin(B)}{18} $$ 
+		$$ sin(A) = \frac{sin(45.6^\circ) * 20}{18} $$ 
+		$$ sin(A) = 0.794 $$ 
+		$$ arcsin(0.794) = 0.917 $$ 
+		$$ 0.917 * 57.3 = 52.544^\circ $$ 
+	</mathJax>
 <p>
 So angle A is 52.544 degrees, and angle B is 81.856 degrees…
 </p>
@@ -606,8 +233,9 @@ ASA triangles are triangles that have two angles and a side in between known…
 <p>
 The first step is to find the angle of C through subtraction of 180 with both of the known angles…
 </p>
-
-<example>180 - 67.2 - 47.4 = 65.4</example>
+<mathJax>
+	$$ 180^\circ - 67.2^\circ - 47.4^\circ = 65.4^\circ $$
+</mathJax>
 <p>
 Angle C is 65.4 degrees…
 </p>
@@ -616,16 +244,16 @@ Angle C is 65.4 degrees…
 <p>
 Then we solve for all the sides using The Law of Sines…
 </p>
-
-<example>a / sin(A) = b / sin(B)</example>
-<example>a / sin(67.2&deg;) = 20 / sin(47.4&deg;)</example>
-<example>a = (20 / sin(47.4&deg;)) * sin(67.2&deg;)</example>
-<example>a = 25.047</example>
-
-<example>c / sin(C) = b / sin(47.4&deg;)</example>
-<example>c / sin(65.4&deg;) = 20 / sin(47.4&deg;)</example>
-<example>c = (20 / sin(47.4&deg;)) * sin(65.4&deg;)</example>
-<example>c = 24.704</example>
+	<mathJax>
+		$$ \frac{a}{sin(A)} = \frac{b}{sin(B)} $$
+		$$ \frac{a}{sin(67.2^\circ)} = \frac{20}{sin(47.4^\circ)} $$
+		$$ a = \frac{20}{sin(47.4^\circ}) * sin(67.2^\circ) $$
+		$$ a = 25.047 $$
+		$$ \frac{c}{sin(C)} = \frac{b}{sin(47.4^\circ)} $$
+		$$ \frac{c}{sin(65.4^\circ)} = \frac{20}{sin(47.4^\circ)} $$
+		$$ c = \frac{20}{sin(47.4^\circ)} * sin(65.4^\circ) $$
+		$$ c = 24.704 $$
+	</mathJax>
 <p>
 Side a is 25.047 while side c is 24.704…
 </p>
@@ -640,9 +268,10 @@ AAS triangles are triangles with two angles and a side not in between known…
 <p>
 First we find the third, unknown angle…
 </p>
-
-<example>180&deg; - 86.3&deg; - 45&deg; = 48.7&deg;</example>
-<example>C = 48.7&deg;</example>
+	<mathJax>
+		$$ 180° - 86.3° - 45° = 48.7°$$ 
+		$$ \angle C = 48.7°$$ 
+	</mathJax>
 <p>
 Angle C is 48.7 degrees…
 </p>
@@ -651,14 +280,14 @@ Angle C is 48.7 degrees…
 <p>
 Next use the Law of Cosines to find the two remaining unknown sides…
 </p>
-
-<example>a / sin(45&deg;) = 16 / sin(86.3&deg;)</example>
-<example>a = (16 / sin(86.3&deg;) * sin(45&deg;)</example>
-<example>a = 11.337</example>
-
-<example>c / sin(48.7&deg;) = 16 / sin(86.3&deg;)</example>
-<example>c = (16 / sin(86.3&deg;) * sin(48.7&deg;)</example>
-<example>c = 12.045</example>
+	<mathJax>
+		$$ \frac{a}{sin(45°)} = \frac{16}{sin(86.3°)} $$
+		$$ a = \frac{16}{sin(86.3°)} * sin(45°) $$
+		$$ a = 11.337 $$
+		$$ \frac{c}{sin(48.7°)} = \frac{16}{sin(86.3°)} $$
+		$$ c = \frac{16}{sin(86.3°)} * sin(48.7°) $$
+		$$ c = 12.045 $$
+	</mathJax>
 <p>
 Side a is 11.337 and side c is 12.045…
 </p>
@@ -680,118 +309,23 @@ AAA triangles like this example aren’t solvable since no side is known which m
 
 <h2>Formulas for Solving Triangles</h2>
 <h3>Triangle Interior Angle Theorem</h3>
-<example>∠A + ∠B + ∠C = 180</example>
-<example>180 - ∠C - ∠B = ∠A</example>
-<example>180 - ∠B - ∠A = ∠C</example>
-<example>180 - ∠A - ∠C = ∠B</example>
+	<mathJax>
+		$$ \angle A + \angle B + \angle C = 180 $$
+		$$ 180 - \angle C - \angle B = \angle A $$
+		$$ 180 - \angle B - \angle A = \angle C $$
+		$$ 180 - \angle A - \angle C = \angle B $$
+	</mathJax>
 <h3>Law of Cosines</h3>
-<math>
-  <mrow>
-    <mi>a</mi>
-    <mo>=</mo>
-    <msqrt>
-      <mrow>
-        <msup><mi>b</mi><mn>2</mn></msup>
-        <mo>+</mo>
-        <msup><mi>c</mi><mn>2</mn></msup>
-        <mo>-</mo>
-        <mn>2</mn><mi>b</mi><mi>c</mi>
-        <mo>&#x2061;</mo>
-        <mo>cos</mo><mo>(</mo><mi>A</mi><mo>)</mo>
-      </mrow>
-    </msqrt>
-  </mrow>
-</math><br>
-<math>
-  <mrow>
-    <mi>b</mi>
-    <mo>=</mo>
-    <msqrt>
-      <mrow>
-        <msup><mi>a</mi><mn>2</mn></msup>
-        <mo>+</mo>
-        <msup><mi>c</mi><mn>2</mn></msup>
-        <mo>-</mo>
-        <mn>2</mn><mi>a</mi><mi>c</mi>
-        <mo>&#x2061;</mo>
-        <mo>cos</mo><mo>(</mo><mi>B</mi><mo>)</mo>
-      </mrow>
-    </msqrt>
-  </mrow>
-</math><br>
-<math>
-  <mrow>
-    <mi>c</mi>
-    <mo>=</mo>
-    <msqrt>
-      <mrow>
-        <msup><mi>a</mi><mn>2</mn></msup>
-        <mo>+</mo>
-        <msup><mi>b</mi><mn>2</mn></msup>
-        <mo>-</mo>
-        <mn>2</mn><mi>a</mi><mi>b</mi>
-        <mo>&#x2061;</mo>
-        <mo>cos</mo><mo>(</mo><mi>C</mi><mo>)</mo>
-      </mrow>
-    </msqrt>
-  </mrow>
-</math><br>
+	<mathJax>
+		$$ a = \sqrt{b^2 + c^2 - 2bc * cos(A)} $$
+		$$ b = \sqrt{a^2 + c^2 - 2ac * cos(B)} $$
+		$$ c = \sqrt{a^2 + b^2 - 2ab * cos(C)} $$
+	</mathJax>
 <h3>Law of Sines</h3>
-<br><br><math display="block">
-  <mrow>
-    <mfrac>
-      <mi>a</mi>
-      <mrow>
-        <mo>sin</mo><mi>A</mi>
-      </mrow>
-    </mfrac>
-    <mo>=</mo>
-    <mfrac>
-      <mi>b</mi>
-      <mrow>
-        <mo>sin</mo><mi>B</mi>
-      </mrow>
-    </mfrac>
-    <mo>=</mo>
-    <mfrac>
-      <mi>c</mi>
-      <mrow>
-        <mo>sin</mo><mi>C</mi>
-      </mrow>
-    </mfrac>
-  </mrow>
-</math>
-<br><br><math display="block">
-  <mrow>
-    <mfrac>
-      <mi>sin(A)</mi>
-      <mrow>
-        <mo>a</mo>
-      </mrow>
-    </mfrac>
-    <mo>=</mo>
-    <mfrac>
-      <mi>sin(B)</mi>
-      <mrow>
-        <mo>b</mo>
-      </mrow>
-    </mfrac>
-    <mo>=</mo>
-    <mfrac>
-      <mi>sin(C)</mi>
-      <mrow>
-        <mo>c</mo>
-      </mrow>
-    </mfrac>
-  </mrow>
-</math>
-
-
-		
-		
-		
-
-
+	<mathJax>
+		$$ \frac{a}{sin(A)} =  \frac{b}{sin(B)} =  \frac{c}{sin(C)} \\\\$$
+		$$ \frac{sin(A)}{a} =  \frac{Sin(B)}{b} =  \frac{Sin(C)}{c} $$
+	</mathJax>
  <script src="../Important/DigitalClock.js"></script>
 	</body>
 

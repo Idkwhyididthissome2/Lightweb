@@ -12,11 +12,15 @@
 	<p>
 	Inverse functions are functions that reverse or do the opposite things as their normal or regular function counterparts. For example, the conversion from celsius to fahrenheit is...
 	</p>
-	<example>f(x) = (9/5 * x) + 32</example>
+	<mathJax>
+		$$ f(x) = (\frac{9}{5} * x) + 32 $$
+	</mathJax>
 	<p>
 	This is the formula used to convert celsius temperatures into fahrenheit temperatures, however if we do the opposite and convert fahrenheit temperatures to celsius, then the formula would be...
 	</p>
-	<example>c(x) = (x - 32) * 5/9</example>
+	<mathJax>
+		$$ c(x) = (x - 32) * \frac{5}{9} $$
+	</mathJax>
 	<p>
 	Notice how every operation on x is reversed, the +32 turned into -32 and 9/5 turned into 5/9.
 	</p>
@@ -24,114 +28,71 @@
 	<p>
 	Inverse functions are shown as the regular function but instead with a -1 as the exponent and the input (x) value being the output (y)...
 	</p>
-	<example>f<sup>-1</sup>(y) = f(x)</example>
+	<mathJax>
+		$$ f^{-1}(y) = f(x) $$
+	</mathJax>
 	<p>
 	This is similar to whole numbers with negative exponents...
 	</p>
-	<example>2<sup>-1</sup> = 1/2<sup>1</sup></example><br><br>
-	<example>f(x) = 3x - 2</example>
-	<example>f<sup>-1</sup>(x) = (x + 2) / 3</example>
+	<mathJax>
+		$$ 2^{-1} = \frac{1}{2^1} \\ \\ $$
+		$$ f(x) = 3x - 2 $$
+		$$ f^{-1}(x) = \frac{x + 2}{3}$$
+	</mathJax>
 	<h2>Finding Inverse Functions</h2>
 	<p>
 	To find inverse functions, first change the f(x) in the equation to y...
 	</p>
-	<example>f(x) = 9x - 5</example>
-	<example>y = 9x - 5</example>
+	<mathJax>
+		$$ f(x) = 9x - 5 $$
+		$$ y = 9x - 5 $$
+	</mathJax>
 	<p>
 	Next, swap y and x...
 	</p>
-	<example>x = 9y - 5</example>
+	<mathJax>
+		$$ x = 9y - 5 $$
+	</mathJax>
 	<p>
 	Then solve the equation...
 	</p>
 	<example>Adding 5 on both sides</example>
-	<example>x + 5 = 9y</example>
+	<mathJax>
+		$$ x + 5 = 9y $$
+	</mathJax>
 	<example>Dividing both sides by 9</example>
-	<math>
-	<mrow>
-	<mfrac>
-	<mtext>x + 5</mtext>
-	<mn>9</mn>
-	</mfrac>
-	<ms>&nbsp;=&nbsp;</ms>
-	<mn>y</mn>
-	</mrow>
-	</math>
+	<mathJax>
+		$$ \frac{x + 5}{9} = \frac{9y}{9} $$
+		$$ \rightarrow \frac{x + 5}{9} = y $$
+	</mathJax>
 	<p>
 	Now change the x in the equation with f&nbsp;<sup>-1</sup>(x)...
-	<math>
-	<mrow>
-	<msup><mtext>f</mtext><mn>&nbsp;-1</mn></msup>
-	<mtext>(x)</mtext>
-	<ms>&nbsp;=&nbsp;</ms>
-	<mfrac>
-	<mtext>x + 5</mtext>
-	<mn>9</mn>
-	</mfrac>
-	</mrow>
-	</math>
+	<mathJax>
+		$$ f^{-1}(x) =  \frac{x + 5}{9} $$
+	</mathJax>
 	<h2>Verifying Inverse Functions Through Composition</h2>
 	<p>
 	You can verify if two functions are the inverse of each other through composition. In order for two functions to be the inverse of each other, they need to meet these equations...
 	</p>
-	<example>f(f&nbsp;<sup>-1</sup>(x)) = x</example>
-	<example>f&nbsp;<sup>-1</sup>(f(x)) = x</example>
+	<mathJax>
+		$$ f\left(f^{-1}(x) \right) = x $$
+		$$ f^{-1}\left(f(x) \right) = x $$
+	</mathJax>
 	<p>
 	So if f(x) composed of f<sup>-1</sup>(x) or if f<sup>-1</sup>(x) composed of f(x) equals x, then that means that the two functions are inverses of each other. For example...
 	</p>
-	<example>f(x) = -5x + 3</example>
-	<math>
-	<mrow>
-	<mtext>g(x)</mtext>
-	<ms>&nbsp;=&nbsp;</ms>
-	<mfrac>
-	<mtext>x - 3</mtext>
-	<mn>-5</mn>
-	</mfrac>
-	</mrow>
-	</math>
+	<mathJax>
+		$$ f(x) = -5x + 3 $$
+		$$ g(x) =  -\frac{x - 3}{5} $$
+	</mathJax>
 	<p>
 	So to see if they're inverses of each other, we must plug in the equation in f(x) over to g(x) and vice versa...
 	</p>
-	<example>f(g(x))</example>
-	<example>f(g(x)) = -5((x - 3) / -5) + 3 = </example>
-	<example>x - 3 + 3</example>
-	<example>f(g(x) = x</example><br><br>
-	<example>g(f(x)</example>
-	<math>
-	<mrow>
-	<mtext>g(f(x)</mtext>
-	<ms>&nbsp;=&nbsp;</ms>
-	<mfrac>
-	<mtext>(-5x + 3) - 3</mtext>
-	<mn>-5</mn>
-	</mfrac>
-	</mrow>
-	</math><br><br>
-	<math>
-	<mrow>
-	<mtext>g(f(x)</mtext>
-	<ms>&nbsp;=&nbsp;</ms>
-	<mfrac>
-	<mtext>-5x</mtext>
-	<mn>-5</mn>
-	</mfrac>
-	</mrow>
-	</math><br><br>
-	<math>
-	<mrow>
-	<mtext>g(f(x)</mtext>
-	<ms>&nbsp;=&nbsp;</ms>
-	<mfrac>
-	<mtext>-5x</mtext>
-	<mn>-5</mn>
-	</mfrac>
-	<ms>&nbsp;=&nbsp;</ms>
-	<ms>x</ms>
-	</mrow>
-	</math><br><br>
-	<example>g(f(x)) = x</example>
-	<example>f(g(x)) = x</example>
+	<mathJax>
+		$$ f(g(x)) = -5\left(-\frac{x - 3}{5}\right) + 3 $$
+		$$ \rightarrow x - 3 + 3 $$
+		$$ f(g(x) = x $$
+	</mathJax>
 	<p>
 	Since f(g(x)) and g(f(x)) equal x, that means that the two functions are inverses of each other.
 	</p>

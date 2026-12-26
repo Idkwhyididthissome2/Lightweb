@@ -2,80 +2,105 @@
 
 <!DOCTYPE html>
 <html>
-  <head>
-    <title>Lightweb Terms and Whatever</title>
-    <link rel="stylesheet" href="CSS/Lightweb.css">
-	  <link rel="icon" type="image/png" href="Images/Lightweb.icon.png">
-    <style>
-      #div{
-      width: 100%;
-      max-width: 600px;
-      margin: 0 auto;
-      border: 3px solid var(--border);
-      padding: 20px;
-      }
-      #button1{
-      display: block;
-      }
+	<head>
+		<title>Lightweb Terms and Whatever</title>
+		<link rel="stylesheet" href="CSS/Lightweb.css">
+		<style>
+			#div {
+				width: 100%;
+				max-width: 600px;
+				margin: 0 auto;
+				border: 3px solid var(--border);
+				padding: 20px;
+			}
+			#button1{
+				display: block;
+			}
       
-      #button2, #button3, #button4, #button5{
-      display: none;
-      }
+			#button2, #button3, #button4, #button5{
+				display: none;
+			}
 	  
 
-		#DigitalCalendar{
-		position: absolute;
-		text-align: center;
-		top: 500px;
-		left: 800px;
-		font-size: 25px;
-		width: 300px;
-		border: 2px solid var(--DigitalClockBackground);
-		border-radius: 15px; 
-		font-weight: var(--FontWeight)
-		}
-		button{
-		padding: 5px;
-		font-size: 35px;
-		}
-		
-		#inputPassword {
-			font-size: 35px !important;
-		}
-    </style>
-  </head>
-  <body>
-    <h1 style="text-align: center;">Terms and Whatever</h1>
-	<div id="password" style="display: block; text-align: center;">
-	<h2>Enter the Password</h2>
-	<input style="font-size: 25px;" id="inputPassword"></input><br><br>
-	<button onClick="checkPassword()" id="check">Enter</button>
-	</div>
-    <div id="div" style="display: none">
-	<h2>Main Rules</h2>
-    <p>
-		1. No altering the original code (however creating extensions or original articles are permitted).
-    </p>
-	<p>
-		2. Never use Lightweb when a screen recorder potentially being viewed by a third party like GoGuardian is enabled. (VERY VERY VERY IMPORTANT).
-	</p>
-	<h2>Creation Rules</h2>
-	<p>
-		1. AI use in programming on the client-side (HTML, CSS, JS, etc) is permitted, however entire files created (or mostly/majority) from AI are not allowed. Content on the site itself should not contain any AI generated information.
-	</p>
-	<p>
-		2. Any inappropriate, vulgar, sensitive, or derogatory (directed toawrds a certain race, group, age, etc), information on original content will either not be allowed on Lightweb or will come with a discretion warning at the top of the page.
-	</p>
-    <button id="button1" style="display: flex; justify-content: center; display: block;" onclick="proceed1();">I agree to the terms and whatever and just take me to the site already.</button>
-    <button id="button2" style="display: flex; justify-content: center; display: none;" onclick="proceed2();">I don't really believe you. Click me again.</button>
-    <button id="button3" style="display: flex; justify-content: center; display: none;" onclick="proceed3();">I still don't really believe you. Click me again again.</button>
-    <button id="button4" style="display: flex; justify-content: center; display: none;" onclick="proceed4();">Click me again.</button>
-    <button id="button5" style="display: flex; justify-content: center; display: none;" onclick="proceed5();">Alright click me again to go to Lightweb.</button>
-    <button id="pcVer" style="display: none; justify-content: center; font-size: 30px;" onclick="PC()">PC</button>
-	<button id="phoneVer" style="display: none; justify-content: center; font-size: 30px;" onclick="Phone()">Phone</button>
-	<button id="laptopVer" style="display: none; justify-content: center; font-size: 30px;" onclick="Laptop()">Laptop</button>
+			#DigitalCalendar{
+				position: absolute;
+				text-align: center;
+				top: 500px;
+				left: 800px;
+				font-size: 25px;
+				width: 300px;
+				border: 2px solid var(--DigitalClockBackground);
+				border-radius: 15px; 
+				font-weight: var(--FontWeight)
+			}
+			button{
+				padding: 5px;
+				font-size: 35px;
+			}
+			#inputPassword {
+				font-size: 35px !important;
+			}
+			
+			@keyframes scroll {
+				from { transform: translateX(100%); }
+				to { transform: translateX(-100%); }
+			}
 
-</div>
+			#infoScroll {
+				display: flex;
+				flex-direction: row;
+				gap: 250px;
+				font-weight: bold;
+				width: 100%;
+				white-space: nowrap;
+				animation: scroll 15s linear infinite;
+			}
+			
+			body {
+				overflow: hidden;
+			}
+			
+		</style>
+	</head>
+	<body>
+		<h1 style="text-align: center;">Terms and Whatever</h1>
+		<div id="infoScroll">
+			<p>100+ Articles</p>
+			<p>Some Games</p>
+			<p>15+ Calculators</p>
+			<p>Creepypastas Included</p>
+			<p>Artificial Idiots Excluded</p>
+			<p>Encoding Translators</p>
+		</div>
+		<div id="password" style="display: block; text-align: center;">
+			<h2>Enter the Password</h2>
+				<input style="font-size: 25px;" id="inputPassword"></input><br><br>
+				<button onClick="checkPassword()" id="check">Enter</button>
+		</div>
+		<div id="div" style="display: none">
+		<h2>Main Rules</h2>
+		<p>
+			1. No altering the original code (however creating extensions or original articles are permitted).
+		</p>
+		<p>
+			2. Never use Lightweb when a screen recorder potentially being viewed by a third party like GoGuardian is enabled. (VERY VERY VERY IMPORTANT).
+		</p>
+		<h2>Creation Rules</h2>
+		<p>
+			1. AI use in programming on the client-side (HTML, CSS, JS, etc) is permitted, however entire files created (or mostly/majority) from AI are not allowed. Content on the site itself should not contain any AI generated information.
+		</p>
+		<p>
+			2. Any inappropriate, vulgar, sensitive, or derogatory (directed toawrds a certain race, group, age, etc), information on original content will either not be allowed on Lightweb or will come with a discretion warning at the top of the page.
+		</p>
+		<button id="button1" style="display: flex; justify-content: center; display: block;" onclick="proceed1();">I agree to the terms and whatever and just take me to the site already.</button>
+		<button id="button2" style="display: flex; justify-content: center; display: none;" onclick="proceed2();">I don't really believe you. Click me again.</button>
+		<button id="button3" style="display: flex; justify-content: center; display: none;" onclick="proceed3();">I still don't really believe you. Click me again again.</button>
+		<button id="button4" style="display: flex; justify-content: center; display: none;" onclick="proceed4();">Click me again.</button>
+		<button id="button5" style="display: flex; justify-content: center; display: none;" onclick="proceed5();">Alright click me again to go to Lightweb.</button>
+		<button id="pcVer" style="display: none; justify-content: center; font-size: 30px;" onclick="PC()">PC</button>
+		<button id="phoneVer" style="display: none; justify-content: center; font-size: 30px;" onclick="Phone()">Phone</button>
+		<button id="laptopVer" style="display: none; justify-content: center; font-size: 30px;" onclick="Laptop()">Laptop</button>
+	</div>
 	<script src="Important/DigitalClock.js"></script>
 
  

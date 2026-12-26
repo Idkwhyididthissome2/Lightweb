@@ -38,7 +38,7 @@ text-decoration: underline;
 text-decoration-color: #FDF89D;
 }
 
-math{
+mathJax{
 	font-size: 25px;
 	text-align: center;
 	margin-top: 30px;
@@ -93,7 +93,6 @@ img{
 	margin-right: auto;
 	margin-bottom: 55px;
 	margin-top: 55px;
-	border: 2px solid color-mix(in oklab, var(--border) 70%, black 30%);
 }
 
 /* Headings */

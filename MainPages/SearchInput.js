@@ -1,55 +1,62 @@
-let listMap = new Map();
-let sortedMap = new Map();
+let listItemsArray = [];
+let sortedArray = [];
 
 
 
 Array.from(SearchInputVacuum.children).forEach((li, index) => {
-	listMap.set(
-		li.querySelector("a").getAttribute("href"),
-		li.textContent
-			.replaceAll("\n", "")
-			.replaceAll("\t", "")
+	listItemsArray.push(
+		[
+			li.querySelector("a").getAttribute("href"),
+			li.textContent.replaceAll("\n", "").replaceAll("\t", ""),
+			li.classList
+		]
 	);
 });
 
-listMap.delete(Array.from(listMap.keys()).pop());
-
+listItemsArray.pop();
 
 sortingSetting.value = "alphabeticalLength";
-
 
 
 function sort(searchToggle){
 	let type = sortingSetting.value;
 	SearchInputVacuum.innerHTML = "";
 	if(searchToggle){
-		console.log("HE");
 		search();
 	}
-	if(type == "alphabetical"){
-		sortedMap = new Map( [...listMap.entries()].sort((a, b) => a[1].localeCompare(b[1])));
-	} else if(type == "length"){
-		sortedMap = new Map( [...listMap.entries()].sort((a, b) => a[1].length - b[1].length));
-	} else if(type == "alphabeticalLength"){
-		sortedMap = new Map( [...listMap.entries()].sort((a, b) => {
-			const alphabetOrder = a[1][0].localeCompare(b[1][0]);
-			if(alphabetOrder !== 0){
-				return alphabetOrder;
-			}
-			
-			return a[1].length - b[1].length;
-		}));
-	} else {
-        sortedMap = new Map(listMap);
-    }
-	
-
-	sortedMap.forEach( (value, key) => {
+	switch(type){
+		case "alphabetical":
+			sortedArray = listItemsArray.sort((a, b) => {
+				return a[1].toLowerCase().localeCompare(b[1].toLowerCase());
+			});
+		break;
+		case "length":
+			sortedArray = listItemsArray.sort((a, b) => {
+				return a[1].length - b[1].length;
+			});
+		break;
+		case "alphabeticalLength":
+			sortedArray = listItemsArray.sort((a, b) => {
+				const alphabetOrder = a[1][0].localeCompare(b[1][0]);
+				if(alphabetOrder !== 0){
+					return alphabetOrder;
+				}
+				return a[1].length - b[1].length;
+			});
+		break;
+	} 
+	sortedArray.forEach((listObj) => {
 		const li = document.createElement("li");
 		const a = document.createElement("a");
 	
-		a.textContent = value;
-		a.href = key;
+		a.textContent = listObj[1];
+		a.href = listObj[0];
+	
+		if(listObj[2].length > 0){
+			listObj[2].forEach(cls => {
+				li.classList.add(cls);
+			});
+		}
 	
 		li.appendChild(a);
 		SearchInputVacuum.appendChild(li);
@@ -69,18 +76,43 @@ function sort(searchToggle){
 sort(false);
 
 function search(){
-	let searchTerm = searchInput.value;
-    let visibleCount = 0;
-    document.querySelectorAll('#SearchInputVacuum li').forEach((li) => {
-		const text = li.textContent;
-		const isVisible = text.includes(searchTerm);
+	const searchTerm = searchInput.value;
+	let searchTags = [];
+	let visibleCount = 0;
+	const visibleListItems = document.querySelectorAll('#SearchInputVacuum li');
+	
+	document.getElementById("topicSorting").querySelectorAll("input").forEach(cb => {
+		if(cb.checked){searchTags.push(cb.getAttribute("filt"))};
+	});
+	
+	visibleListItems.forEach(li => {
+		const text = li.querySelector("a").textContent;
+		const meetSearchTags = searchTags.every(tag => li.classList.contains(tag.trim().toLowerCase()));
+		let isVisible = false;
+		
+		if(meetSearchTags){
+			isVisible = text.startsWith(searchTerm);
+		}
 		li.style.display = isVisible ? '' : 'none';
 		if (isVisible) visibleCount++;
-    });	
-
-    noArticles.style.display = visibleCount === 0 ? 'block' : 'none';
+	});
 }
 
 searchInput.addEventListener('input', search);
 sortingSetting.addEventListener("change", () => sort(true));
 sortingSetting.addEventListener('change', search);
+topicSorting.querySelectorAll("input").forEach(input => {
+	input.addEventListener('change', treeSearch);
+	treeSearch();
+	function treeSearch(){
+		search();
+		const sibling = input.parentElement.nextElementSibling;
+		if(sibling && sibling.nodeName == "UL"){
+			if(input.checked){
+				sibling.style.display = "block";
+			} else {
+				sibling.style.display = "none";
+			}
+		}
+	}
+});

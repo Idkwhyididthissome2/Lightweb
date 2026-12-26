@@ -12,72 +12,99 @@
 <p>	
 	Composite Functions in mathematics are functions that contain and or are inside another function. An example of a composite function is combining f(x) and g(x)...
 </p>
-	<example>f(x) &invisibletimes; g(x) = f(g(x)) = "f of g of x"
+	<mathJax>
+		$$ f(x) \cdot g(x) \rightarrow f(g(x)) \rightarrow \text{"f of g of x"}$$ 
+	</mathJax>
 <p>
 	For example, lets make two functions, f(x) and g(x)...
 </p>	
-    <example>f(x)  g(x)</example>
+   <mathJax>
+		$$ f(x) \ \ \ g(x)$$ 
+	</mathJax>
 <p>  
 	And then give them their formulas...
 </p>
-    <example>f(x) = 2x + 3</example>
-    <example>g(x) = x - 5</example>
+     <mathJax>
+		$$ f(x) = 2x + 3 $$
+		$$ g(x) = x - 5 $$
+	</mathJax>
 <p>  
 	And finally lets define an h(x) function...
 </p>
-    <example>h(x)</example>
+    <mathJax>
+		$$ h(x) $$
+	</mathJax>
 <p>  
 	So in this example, h(x) is a <b>composite function</b>, where g(x) is inside of f(x)...
 </p>
-	<example>h(x) = f(g(x))</example>
+	<mathJax>
+		$$ h(x) = f(g(x))$$
+	</mathJax>
 <p>  
 	So h(x) is the <b>composite function</b>, f(x) as the outer function, and g(x) as the inner function. <br><br>
 </p>
 <p>
 	g(x) is essentially the x part in f(x) since it replaces x in f(x)...
 </p>
-	<example>f(g(x)) ---> x = g(x)</example> 
+	<mathJax>
+		$$ f(g(x)) \rightarrow x = g(x) $$
+	</mathJax>
   <h2>Evaluating Composite Functions</h2>
 <p>  
 	Evaluating composite function is finding the output of it. For example, lets give f(x) and g(x) equations...
 </p>
-<example>f(x) = 2x - 3</example>
-<example>g(x) = 3x + 1</example>
+	<mathJax>
+		$$ f(x) = 2x - 3 $$
+		$$ g(x) = 3x + 1 $$
+	</mathJax>
 <p>
 	And lets input 5 in g(x)...
 </p>
-<example>g(5) = 3x + 1</example>
+	<mathJax>
+		$$ g(5) = 3x + 1 $$
+		$$ \rightarrow 3(5) + 1 $$
+	</mathJax>
 <p>
 	Lets evaluate g(5)...
 </p>
-<example>g(5) = 3(5) + 1</example>
-<example>g(5) = 15 + 1</example>
-<example>g(5) = 16</example>
+	<mathJax>
+		$$ \rightarrow 3(5) + 1 $$
+		$$ \rightarrow 15 + 1 $$
+		$$ = 16 $$
+	</mathJax>
 <p>
 	So g(5) equals 16, now lets input that into f(x)...
 </p>
-<example>f(16) = 2x - 3</example>
-<example>f(16) = 2(16) - 3</example>
-<example>f(16) = 32 - 3</example>
-<example>f(16) = 29</example>
+	<mathJax>
+		$$ f(16) = 2x - 3$$
+		$$ \rightarrow 2(16) - 3 $$
+		$$ \rightarrow 32 - 3 $$
+		$$ = 29 $$
+	</mathJax>
 <p>
 	So finally f(g(5)) equals 29...
 </p>
-<example>f(g(5)) = 29 --> g(5) = 16</example>
+	<mathJax>
+		$$ f(g(5)) = 29 \rightarrow g(5) = 16 $$
+	</mathJax>
 <h2>Finding Composite Functions</h2>
 <p>
 	To find a composite function, substitute x in the outer function with g(x), the inner function. For example...
 </p>
-<example>f(x) = 2x<sup>2</sup> + 3x</example>
-<example>g(x) = 4x + 4</example>
-<example>Whats f(g(4))?</example>
+	<mathJax>
+		$$ \text{What's does f(g(4)) output?} $$
+		$$ f(x) = 2x^2 + 3x $$
+		$$ g(x) = 4x + 4 $$
+	</mathJax>
 <p>
 	Lets substitute the x in f(x) with 4x + 4...
 </p>
-<example>f(4x + 4) = 2(4x + 4)<sup>2</sup> + 3(4x + 4)</example>
-<example>f(4x + 4) = 2(16x<sup>2</sup> + 32x + 16) + 12x + 12</example>
-<example>f(4x + 4) = 32x<sup>2</sup> + 64x + 32 + 12x + 12</example>
-<example>f(4x + 4) = 32x<sup>2</sup> + 76x + 44 </example>
+	<mathJax>
+		$$ f(4x + 4) = 2(4x + 4)^2 + 3(4x + 4) $$
+		$$ \rightarrow 2(16x^2 + 32x + 16) + 12x + 12 $$
+		$$ \rightarrow 32x^2 + 64x + 32 + 12x + 12 $$
+		$$ = 32x^2 + 76x + 44 $$
+	</mathJax>
 <p>
 	So the composite function of g(x) and f(x) is 32x<sup>2</sup> + 76x + 44.
 </p>
@@ -85,18 +112,23 @@
 <p>
 	The commutative property in multiplication where the order of multiplication results in the same answer does not apply to composite functions, changing the order of composing will result in a different answer...
 </p>
-	<example>f(x) = 2x - 1</example>
-	<example>g(x) = x<sup>2</sup></example>
-	<example>What's f(g(3))</example>
-	<example>g(3) = 3<sup>2</sup></example>
-	<example>g(3) = 9</example>
-	<example>f(9) = 18 - 1</example>
-	<example>f(9) = 17</example>
-	<example>What's g(f(3))</example>
-	<example>f(3) = 6 - 1</example>
-	<example>f(3) = 5</example>
-	<example>g(5) = 5<sup>2</sup></example>
-	<example>g(5) = 25</example>
+	<mathJax>
+		$$ \text{What's does f(g(3)) output?} $$
+		$$ f(x) = 2x - 1 $$
+		$$ g(x) = x^2 $$
+		$$ f(g(3)) \rightarrow f(3^2) $$
+		$$ \rightarrow f(9) $$
+		$$ \rightarrow 2(9) - 1$$
+		$$ \rightarrow 18 - 1$$
+		$$ f(g(3)) = 17$$
+		$$ \text{What's does g(f(3)) output?} $$
+		$$ f(g(3)) \rightarrow g(2(3) - 1) $$
+		$$ \rightarrow g(5) \rightarrow 5^2 $$
+		$$ \rightarrow 5 * 5 $$
+		$$ g(f(3)) = 25$$
+		$$ 17 \ne 25 $$
+		$$ \text{Therefore: } f(g(3)) \ne g(f(3))$$
+	</mathJax>
 <p>	
 	Notice how flipping the outer function with the inner function results in a different answer. 
 </p>
@@ -104,23 +136,31 @@
 <p>
 	Composing functions can be shown through a few ways, like through having the inner function inside the parantheses of the outer function...
 </p>
-	<example>f(g(x))</example>
+	<mathJax>
+		$$ f(g(x)) $$
+	</mathJax>
 <p>
 	This means that g is composed in f.<br><br>
 </p>
 <p>
 	They can also appear with the two function letters being multiplied together...
 </p>
-	<example>(f ⋅ g)(x)</example>
+	<mathJax>
+		$$ (f \cdot g)(x) $$
+	</mathJax>
 <p>
 	The order of multiplication is very important as the second letter is the function that is composed by the other function...
 </p>
-	<example>(f ⋅ g)(x) = f(g(x))</example>
-	<example>(g ⋅ f)(x) = g(f(x))</example>
+	<mathJax>
+		$$ (f \cdot g)(x) = f(g(x)) $$
+		$$ (g \cdot f)(x) = g(f(x)) $$
+	</mathJax>
 <p>
 	The inner function can also be enclosed in sqaure brackets...
 </p>
-	<example>f[g(x)]</example>
+	<mathJax>
+		$$ f[g(x)]$$
+	</mathJax>
 <p>
 	This is to show that the x in f(x) is being substituted by g(x).
 </p>

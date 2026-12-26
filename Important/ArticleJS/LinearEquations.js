@@ -23,7 +23,7 @@ let example4DivState = 1;
 let example5DivState = 1;
 
 
-setInterval(update, 100);
+setInterval(update, 25);
 
 
 function update(){
@@ -121,7 +121,7 @@ function update(){
 	}
 	
 	if(example5DivState === 3){
-		LinearEquationsExample5Text1.innerHTML = `Step 2: Distribute the negative sign and "(9x + 7)"`;
+		LinearEquationsExample5Text1.innerHTML = `Step 2: Distribute the negative sign and "(4x + 7)"`;
 		LinearEquationsExample5Text2.innerHTML = `-4x - 7 = 23 + 6x`;
 	}
 	
@@ -167,17 +167,17 @@ LinearEquationsExample2Btn2.addEventListener("click", () => {
 });
 
 LinearEquationsExample3Btn1.addEventListener("click", () => {
-	if(example4DivState == 4) example4DivState = 5
-	if(example4DivState == 3) example4DivState = 4
-	if(example4DivState == 2) example4DivState = 3
-	if(example4DivState == 1) example4DivState = 2
+	if(example3DivState == 4) example3DivState = 5
+	if(example3DivState == 3) example3DivState = 4
+	if(example3DivState == 2) example3DivState = 3
+	if(example3DivState == 1) example3DivState = 2
 });
 
 LinearEquationsExample3Btn2.addEventListener("click", () => {
-	if(example4DivState == 2) example4DivState = 1
-	if(example4DivState == 3) example4DivState = 2
-	if(example4DivState == 4) example4DivState = 3
-	if(example4DivState == 5) example4DivState = 4
+	if(example3DivState == 2) example3DivState = 1
+	if(example3DivState == 3) example3DivState = 2
+	if(example3DivState == 4) example3DivState = 3
+	if(example3DivState == 5) example3DivState = 4
 });
 
 

@@ -100,37 +100,52 @@
 		Just like how digits exponentially increase depending on where it is, for example, tens are 10 ones, hundreds are 10 tens, and thousands areare 10 hundreds. But in hexadecimal, this is different as the digits are multiplied by 16 every space to the left, for example, now tens are 16 ones, hundreds are 256 ones, and thousands are 4096 ones when converted to decimal...
 		</p>
 		<example>Decimal Example #1</example>
-		<example>628 = (6 * 10<sup>2</sup>) + (2 * 10<sup>1</sup>) + (8 * 10<sup>0</sup>)</example>
-		<example>628 = 600 + 20 + 8</example>
-		<example>628 = 628</example>
+		<mathJax>
+			$$ 628 = (6 * 10^2) + (2 * 10^1) + (8 * 10^0) $$
+			$$ \rightarrow (6 * 100) + (2 * 10) + (8) $$
+			$$ \rightarrow 600 + 20 + 8 $$
+			$$ 628 = 628 $$
+		</mathJax>
 		<example>Decimal Example #2</example>
-		<example>6928.63 = (6 * 10<sup>3</sup>) + (9 * 10<sup>2</sup>) + (2 * 10<sup>1</sup>) + (8 * 10<sup>0</sup>) + (6 * 10<sup>-1</sup)> + (3 * 10<sup>-2</sup)></example>
-		<example>6928.63 = 6000 + 900 + 20 + 8 + 0.6 + 0.03</example>
-		<example>6928.63 = 6928.63</example>
+		<mathJax>
+			$$ 6928.63 = (6 * 10^3) + (9 * 10^2) + (2 * 10^1) + (8 * 10^0) + (6 * 10^{-1}) + (3 * 10^{-2}) $$
+			$$ 6928.63 = 6000 + 900 + 20 + 8 + 0.6 + 0.03 $$
+			$$ 6928.63 = 6928.63 $$
+		</mathJax>
 		<example>Hexadecimal Example #1</example>
-		<example>4C = ???</example>
-		<example>4C = (4 * 16) + 12</example>
-		<example>4C = 64 + 12</example>
-		<example>4C = 76</example>
+		<mathJax>
+			$$ 4C = ??? $$
+			$$ 4C = (4 * 16) + 12 $$
+			$$ 4C = 64 + 12 $$
+			$$ 4C = 76 $$
+		</mathJax>
 		<example>Hexadecimal Example #2</example>
-		<example>7CA = (7 * 16<sup>2</sup>) + (12 * 16<sup>1</sup>) + (10 * 16<sup>0</sup>)</example>
-		<example>7CA = (7 * 256) + (12 * 16) + (10 * 1)</example>
-		<example>7CA = 1792 + 192 + 10</example>
-		<example>7CA = 1994</example>
+		<mathJax>
+			$$ 7CA = (7 * 16^2) + (12 * 16^1) + (10 * 16^0) $$
+			$$ 7CA = (7 * 256) + (12 * 16) + (10 * 1)  $$
+			$$ 7CA = 1792 + 192 + 10 $$
+			$$ 7CA = 1994 $$
+		</mathJax>
 		<h2>Convert Decimal to Hexadecimal</h2>
 		<p>
 		To convert a decimal number to a hexadecimal number is to first divide the original number by 16...
 		</p>
 		<example>182 to Hexadecimal</example>
-		<example>182 / 16 = 11 remainder 6</example>
+		<mathJax>
+			$$ \frac{182}{16} = 11 \text{ remainder } 6 $$
+		</mathJax>
 		<p>
 		So now 182 / 16 equals 11 with a remainder of 6. Next, we divide 11 by 16...
 		</p>
-		<example>11 / 16 = 0 remainder 11</example>
+		<mathJax>
+			$$ \frac{11}{16} = 0 \text{ remainder } 11 $$
+		</mathJax>
 		<p>
 		11 / 16 equals 0 with a remainder of 11. To turn 182 into a hexadecimal, we must place the values from bottom to top, so 11 turns into B and 6 stays the same...
 		</p>
-		<example>182<sub>10</sub> --> B6<sub>16</sub></example>
+		<mathJax>
+			$$ 182_{10} = B6_{16} $$
+		</mathJax>
 		<p>
 		So 182 in decimal form is B6 in hexadecimal form.
 		</p>

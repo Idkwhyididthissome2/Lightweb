@@ -1,0 +1,126 @@
+<!DOCTYPE html> 
+<html>
+	<head>
+	
+	</head>
+	<body> 
+		<h1>Rational Root Theorem</h1>
+		<h2>Introduction</h2>
+			<p>
+				The rational root theorem is a core theorem in algebra that determines the <b>rational </b>roots of a <b>polynomial</b>...
+			</p>
+			<mathJax>
+				$$ 2x^4 - 5x^3 + 3x^2 + x - 7 = 0 $$
+			</mathJax>
+			<div class="note">
+				<p></p>
+				<p><b>Rational</b>: Not a complex number or expression.</p>
+				<p><b>Polynomial</b>: An expression with many terms. (Ex. Quadratics)</p>
+				<p><b>&plusmn;</b>: Referring to the number with both a negative and positive sign (&plusmn;1 = -1 and 1)</p>
+			</div>
+		<h2>Steps</h2>
+			<h3>Finding the Possible Factors</h3>
+				<p>The first step of the rational root theorem is to find all the factors of the leading coefficient (the number next to the greatest degree of x) and the constant term...</p>
+				<mathJax>
+					$$ \textbf{5}x^4 - 46x^3 + 84x^2 - 50x + \textbf{7} $$
+				</mathJax>
+				<mathJax>
+					$$ \text{Factors of 5}: &plusmn;1, &plusmn;5 $$
+					$$ \text{Factors of 7}: &plusmn;1, &plusmn;7 $$
+				</mathJax>
+				<p>With the factors found, all the factors of 7 need to be divided by all the factors of 5...</p>
+				<mathJax>
+					$$ \frac{&plusmn;1}{&plusmn;5}, \frac{&plusmn;1}{&plusmn;1}, \frac{&plusmn;7}{&plusmn;1}, \frac{&plusmn;7}{&plusmn;5} $$
+					$$ &plusmn;\frac{1}{1}, &plusmn;\frac{1}{5}, &plusmn;\frac{7}{1}, &plusmn;\frac{7}{5} $$
+					$$ &plusmn;1, &plusmn;\frac{1}{5}, &plusmn;7, &plusmn;\frac{7}{5} $$
+				</mathJax>
+				<p>With this the full set of <i>possible</i> factors is now known. Remember that these numbers are only possible factors and some are not solutions.</p>
+			<h3>Finding the Real Factors</h3>
+				<p>The second step of the rational root theorem is to plug in every possible factor to see if there are any real factors...</p>
+					<mathJax>
+						$$ \text{When x = -1: } \\ 5(-1)^4 - 46(-1)^3 + 84(-1)^2 - 50(-1) + 7 = 0 $$
+						$$ \ \ \ => 5 - (-46) + 84 + 50 + 7 = 0 $$
+						$$ \ \ \ => 192 = 0 $$
+						$$ \text{When x = 1: } \\ 5(1)^4 - 46(1)^3 + 84(1)^2 - 50(1) + 7 = 0 $$
+						$$ \ \ \ => 5 - 46 + 84 - 50 + 7 = 0 $$
+						$$ 0 = 0 \ &checkmark;$$
+						$$ \text{When x = }\frac{1}{5}\text{: }\\  5(\frac{1}{5})^4 - 46(\frac{1}{5})^3 + 84(\frac{1}{5})^2 - 50(\frac{1}{5}) + 7 = 0 $$
+						$$ \ \ \ =>  5(\frac{1}{625}) - 46(\frac{1}{125}) + 84(\frac{1}{25}) - \frac{50}{5} + 7 = 0 $$
+						$$ \ \ \ =>  \frac{5}{625} - \frac{46}{125} + \frac{84}{25} - 10 + 7 = 0 $$
+						$$ \ \ \ =>  \frac{1}{125} - \frac{46}{125} + \frac{420}{125} - 10 + 7 = 0 $$
+						$$ \ \ \ =>  \frac{375}{125} - 10 + 7 = 0 $$
+						$$ \ \ \ =>  3 - 10 + 7 = 0 $$
+						$$ 0 = 0 \ &checkmark;$$
+						$$ \text{When x = }-\frac{1}{5}\text{: }\\  5(-\frac{1}{5})^4 - 46(-\frac{1}{5})^3 + 84(-\frac{1}{5})^2 - 50(-\frac{1}{5}) + 7 = 0 $$
+						$$ \ \ \ =>  5(\frac{1}{625}) + 46(\frac{1}{125}) + 84(\frac{1}{25}) + \frac{50}{5} + 7 = 0 $$
+						$$ \ \ \ =>  \frac{5}{625} + \frac{46}{125} + \frac{84}{25} + 10 + 7 = 0 $$
+						$$ \ \ \ =>  \frac{1}{125} + \frac{46}{125} + \frac{420}{125} + 10 + 7 = 0 $$
+						$$ \ \ \ =>  \frac{467}{125} + 10 + 7 = 0 $$
+						$$ 20.736 = 0 \ $$
+						$$ \text{When x = 7: }\\  5(7)^4 - 46(7)^3 + 84(7)^2 - 50(7) + 7 = 0 $$
+						$$ \ \ \ =>  5(2401) - 46(343) + 84(49) - 50(7) + 7 = 0 $$
+						$$ \ \ \ =>  12005 - 15778 + 4116 - 350 + 7 = 0 $$
+						$$ 0 = 0 &checkmark;\ $$
+						$$ \text{When x = -7: }\\  5(-7)^4 - 46(-7)^3 + 84(-7)^2 - 50(-7) + 7 = 0 $$
+						$$ \ \ \ =>  5(2401) + 46(343) + 84(49) + 50(7) + 7 = 0 $$
+						$$ \ \ \ =>  12005 + 15778 + 4116 + 350 + 7 = 0 $$
+						$$ 32532 = 0 \ $$
+						$$ \text{When x = }\frac{7}{5}{: }\\  5(\frac{7}{5})^4 - 46(\frac{7}{5})^3 + 84(\frac{7}{5})^2 - 50(\frac{7}{5}) + 7 = 0 $$
+						$$ \ \ \ =>  5(\frac{2401}{625}) - 46(\frac{343}{125}) + 84(\frac{49}{25}) - 50(\frac{7}{5}) + 7 = 0 $$
+						$$ \ \ \ =>  19.208 - 128.432 + 164.64 - 70 + 7 = 0 $$
+						$$ -7.584 = 0 \ $$
+						$$ \text{When x = }-\frac{7}{5}{: }\\  5(\frac{7}{5})^4 - 46(\frac{7}{5})^3 + 84(\frac{7}{5})^2 - 50(\frac{7}{5}) + 7 = 0 $$
+						$$ \ \ \ =>  5(\frac{2401}{625}) + 46(\frac{343}{125}) + 84(\frac{49}{25}) + 50(\frac{7}{5}) + 7 = 0 $$
+						$$ \ \ \ =>  19.208 + 128.432 + 164.64 + 70 + 7 = 0 $$
+						$$ 389.28 = 0 \ $$
+					</mathJax>
+				<p>Since 0 = 0 is true when x = 1, 1/5, 7. So the roots of this polynomial is 1, 1/5 and 7, the other root is complex.</p>
+		<h2>Synthetic Division</h2>
+			<p>The rational root theorem can also be paired with <a class="articleLink" href="Synthetic%20Division.html">synthetic division</a> to divide the polynomial and simplify it...</p>
+			<mathJax>
+				$$
+					\begin{array}{c|rrrr}
+					1 & 5 & -46 & 84 & -50 & 7 \\
+					+ & \\
+					\hline
+					& 5
+					\end{array}
+				$$
+			</mathJax>
+			<p>Using the example polynomial from earlier, to synthetically divide it, repeat synthetic division for all the rational roots known...</p>
+			<mathJax>
+				$$
+					\begin{array}{c|rrrrr}
+					1 & 5 & -46 & 84 & -50 & 7 \\
+					+ & & 5 & -41 & 43 & -7 \\
+					\hline
+					& 5 & -41 & 43 & -7 & 0
+					\end{array}
+				$$
+				$$ \text{From } \frac{5x^4 - 46x^3 + 84x^2 - 50x + 7}{x - 1} = 5x^3 - 41x^2 + 43x - 7$$ 
+				$$
+					\begin{array}{c|rrrr}
+					\frac{1}{5} & 5 & -41 & 43 & -7 \\
+					+ && 1 & -8 & 7 \\
+					\hline
+					& 5 & -40 & 35 & 0
+					\end{array}
+				$$
+				$$ \text{From } \frac{5x^3 - 41x^2 + 43x - 7}{x - \frac{1}{5}} = 5x^2 - 40x + 35 $$ 
+				$$
+					\begin{array}{c|rrr}
+					7 & 5 & -40 & 35 \\
+					+ && 35 & -35 \\
+					\hline
+					& 5 & -5 & 0
+					\end{array}
+				$$
+				$$ \text{From } \frac{5x^2 - 40x + 35}{x - 7} = 5x - 5  $$ 
+			</mathJax>
+			<p>Using synthetic division, the polynomial at the beginning has now been reduced to a linear expression...</p>
+			<mathJax>
+				$$ 5x^4 - 46x^3 + 84x^2 - 50x + 7 \rightarrow 5x - 5$$ 
+			</mathJax>
+		<script src="../Important/DigitalClock.js"></script>
+	</body>
+</html>

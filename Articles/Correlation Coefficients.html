@@ -59,935 +59,106 @@
 
 <p>
 The formula is a lot but here it is…
-</p><math display="block">
-<mrow>
-<mfrac>
-	<mrow>
-		<mi>&Sigma;</mi>
-		<mo>(</mo>
-		<msub>
-			<mi>x</mi>
-			<mi>i</mi>
-		</msub>
-		<mo>-</mo>
-		<mover>
-			<mi>x</mi>
-			<mtext>__</mtext>
-		</mover>
-		<mo>)</mo>
-		<mo>(</mo>
-		<msub>
-			<mi>y</mi>
-			<mi>i</mi>
-		</msub>
-		<mo>-</mo>
-		<mover>
-			<mi>y</mi>
-			<mtext>__</mtext>
-		</mover>
-		<mo>)</mo>
-	</mrow>
-	<mrow>
-		<msqrt>
-			<msup>
-				<mrow>
-					<mi>&Sigma;</mi>
-					<mo>(</mo>
-					<msub>
-						<mi>x</mi>
-						<mi>i</mi>
-					</msub>
-					<mo>-</mo>
-					<mover>
-						<mi>x</mi>
-						<mtext>__</mtext>
-					</mover>
-					<mo>)</mo>
-				</mrow>
-				<mn>2</mn> 
-			</msup>
-			<msup>
-				<mrow>
-				<mi>&Sigma;</mi>
-				<mo>(</mo>
-				<msub>
-					<mi>y</mi>
-					<mi>i</mi>
-				</msub>
-				<mo>-</mo>
-				<mover>
-					<mi>y</mi>
-					<mtext>__</mtext>
-				</mover>
-				<mo>)</mo>
-				</mrow>
-				<mn>2</mn>
-			</msup>
-		</msqrt>
-	</mrow>
-</mfrac>
-</mrow>
-</math>
-<math>	
-	<mi>&Sigma;</mi>
-	<mo>(</mo>
-	<msub>
-		<mi>x</mi>
-		<mi>i</mi>
-	</msub>
-	<mo>-</mo>
-	<mi>x</mi>
-	<mo>)</mo>
-	<mtext>: The sum of all the x values in a set first subtracted by the mean. 
-</math>
-<math>	
-	<mi>&Sigma;</mi>
-	<mo>(</mo>
-	<msub>
-		<mi>y</mi>
-		<mi>i</mi>
-	</msub>
-	<mo>-</mo>
-	<mi>y</mi>
-	<mo>)</mo>
-	<mtext>: The sum of all the y values in a set first subtracted by the mean. 
-</math>
+</p>
+	<mathJax>
+		$$ \frac{\sum(x_i - \overline{x})(y_i - \overline{y})}{\sqrt{[\sum(x_i - \overline{x})^2][\sum(y_i - \overline{y})^2]}} $$
+	</mathJax>
 <p>
 The first step to find the correlation coefficent between two variables is to find the average (or mean) of both of them...
-<math>
-	<mtext>Average of&nbsp;</mtext>
-	<mi>x</mi>
-</math>
-<math>
-	<mfrac>
-	<mrow>
-		<mn>4</mn>
-		<mo>+</mo>
-		<mn>9</mn>
-		<mo>+</mo>
-		<mn>19</mn>
-		<mo>+</mo>
-		<mn>29</mn>
-		<mo>+</mo>
-		<mn>44</mn>
-		<mo>+</mo>
-		<mn>58</mn>
-		<mo>+</mo>
-		<mn>75</mn>
-	</mrow>
-	<mrow>
-		<mn>7</mn>
-	</mrow>
-	</mfrac>
-</math>
-<math>
-	<mfrac>
-		<mn>238</mn>
-		<mn>7</mn>
-	</mfrac>
-</math>
-<math>
-	<mtext>Average</mtext>
-	<mo>(</mo>
-	<mi>x</mi>
-	<mo>)</mo>
-	<mo>=</mo>
-	<mn>34</mn>
-</math>
-<br><br>
-<math>
-	<mtext>Average of&nbsp;</mtext>
-	<mi>y</mi>
-</math>
-<math>
-	<mfrac>
-	<mrow>
-		<mn>0</mn>
-		<mo>+</mo>
-		<mn>1</mn>
-		<mo>+</mo>
-		<mn>5</mn>
-		<mo>+</mo>
-		<mn>7</mn>
-		<mo>+</mo>
-		<mn>10</mn>
-		<mo>+</mo>
-		<mn>12</mn>
-		<mo>+</mo>
-		<mn>14</mn>
-	</mrow>
-	<mrow>
-		<mn>7</mn>
-	</mrow>
-	</mfrac>
-</math>
-<math>
-	<mfrac>
-		<mn>49</mn>
-		<mn>7</mn>
-	</mfrac>
-</math>
-<math>
-	<mtext>Average</mtext>
-	<mo>(</mo>
-	<mi>y</mi>
-	<mo>)</mo>
-	<mo>=</mo>
-	<mn>7</mn>
-</math>
+	<mathJax>
+		$$ \text{Average of} x: \frac{4 + 9 + 19 + 29 + 44 + 58 + 75}{7} $$
+		$$ \rightarrow = \frac{238}{7} $$
+		$$ \overline{x} = 34 $$
+		$$ \text{Average of} y: \frac{0 + 1 + 5 + 7 + 10 + 12 + 14}{7} $$
+		$$ \rightarrow = \frac{49}{7} $$
+		$$ \overline{y} = 7 $$
+	</mathJax>
 Next, you all the values subtracted by their averages...
-<math>
-	<mtext>Value of all</mtext>
-	<mo>(</mo>
-	<msub>
-		<mi>x</mi>
-		<mi>i</mi>
-	</msub>
-	<mo>-</mo>
-	<mi>x</mi>
-	<mo>)</mo>
-</math>
-<math>
-	<mo>(</mo>
-	<mn>4</mn>
-	<mo>-</mo>
-	<mn>34</mn>
-	<mo>)</mo>
-	<mo>=</mo>
-	<mn>-30</mn>
-</math>
-<math>
-	<mo>(</mo>
-	<mn>9</mn>
-	<mo>-</mo>
-	<mn>34</mn>
-	<mo>)</mo>
-	<mo>=</mo>
-	<mn>-25</mn>
-</math>
-<math>
-	<mo>(</mo>
-	<mn>19</mn>
-	<mo>-</mo>
-	<mn>34</mn>
-	<mo>)</mo>
-	<mo>=</mo>
-	<mn>-15</mn>
-</math>
-<math>
-	<mo>(</mo>
-	<mn>29</mn>
-	<mo>-</mo>
-	<mn>34</mn>
-	<mo>)</mo>
-	<mo>=</mo>
-	<mn>-5</mn>
-</math>
-<math>
-	<mo>(</mo>
-	<mn>44</mn>
-	<mo>-</mo>
-	<mn>34</mn>
-	<mo>)</mo>
-	<mo>=</mo>
-	<mn>10</mn>
-</math>
-<math>
-	<mo>(</mo>
-	<mn>58</mn>
-	<mo>-</mo>
-	<mn>34</mn>
-	<mo>)</mo>
-	<mo>=</mo>
-	<mn>24</mn>
-</math>
-<math>
-	<mo>(</mo>
-	<mn>75</mn>
-	<mo>-</mo>
-	<mn>34</mn>
-	<mo>)</mo>
-	<mo>=</mo>
-	<mn>41</mn>
-</math>
-<math>
-	<mtext>Value of all</mtext>
-	<mo>(</mo>
-	<msub>
-		<mi>y</mi>
-		<mi>i</mi>
-	</msub>
-	<mo>-</mo>
-	<mi>y</mi>
-	<mo>)</mo>
-</math>
-
-<math>
-	<mo>(</mo>
-	<mn>0</mn>
-	<mo>-</mo>
-	<mn>7</mn>
-	<mo>)</mo>
-	<mo>=</mo>
-	<mn>-7</mn>
-</math>
-<math>
-	<mo>(</mo>
-	<mn>1</mn>
-	<mo>-</mo>
-	<mn>7</mn>
-	<mo>)</mo>
-	<mo>=</mo>
-	<mn>-6</mn>
-</math>
-<math>
-	<mo>(</mo>
-	<mn>5</mn>
-	<mo>-</mo>
-	<mn>7</mn>
-	<mo>)</mo>
-	<mo>=</mo>
-	<mn>-2</mn>
-</math>
-<math>
-	<mo>(</mo>
-	<mn>7</mn>
-	<mo>-</mo>
-	<mn>7</mn>
-	<mo>)</mo>
-	<mo>=</mo>
-	<mn>0</mn>
-</math>
-<math>
-	<mo>(</mo>
-	<mn>10</mn>
-	<mo>-</mo>
-	<mn>7</mn>
-	<mo>)</mo>
-	<mo>=</mo>
-	<mn>3</mn>
-</math>
-<math>
-	<mo>(</mo>
-	<mn>12</mn>
-	<mo>-</mo>
-	<mn>7</mn>
-	<mo>)</mo>
-	<mo>=</mo>
-	<mn>5</mn>
-</math>
-<math>
-	<mo>(</mo>
-	<mn>14</mn>
-	<mo>-</mo>
-	<mn>7</mn>
-	<mo>)</mo>
-	<mo>=</mo>
-	<mn>7</mn>
-</math>
+	<mathJax>
+		$$ \text{Value of all} (x_i - \overline{x}) $$
+		$$ 4 - 34 = -30 $$
+		$$ 9 - 34 = -25 $$
+		$$ 19 - 34 = -15 $$
+		$$ 29 - 34 = -5 $$
+		$$ 44 - 34 = 10 $$
+		$$ 58 - 34 = 24 $$
+		$$ 75 - 34 = 41 $$
+		$$ \text{Value of all} (y_i - \overline{y}) $$
+		$$ 0 - 7 = -7 $$
+		$$ 1 - 7 = -6 $$
+		$$ 5 - 7 = -2 $$
+		$$ 7 - 7 = 0 $$
+		$$ 10 - 7 = 3 $$
+		$$ 12 - 7 = 5 $$
+		$$ 14 - 7 = 7 $$
+	</mathJax>
 <div class="note">
 	<p>&Sigma;: The summation of multiple values</p>
 </div>
 <p>
 	Then to get the value of the numerator of the fraction, you find the sum of all the x values mutliplied with their respective y value...
 </p>
-<math>
-	<msub>
-		<mrow>
-			<mo>(</mo>
-			<msub>
-				<mi>x</mi>
-				<mi>i</mi>
-			</msub>
-			<mo>-</mo>
-			<mi>x</mi>
-			<mo>)</mo>
-		</mrow>
-		<mn>1</mn>
-	</msub>
-	<mo>*</mo>
-	<msub>
-		<mrow>
-			<mo>(</mo>
-			<msub>
-				<mi>y</mi>
-				<mi>i</mi>
-			</msub>
-			<mo>-</mo>
-			<mi>y</mi>
-			<mo>)</mo>
-		</mrow>
-		<mn>1</mn>
-	</msub>
-	<mo>&rarr;</mo>
-	<mo>(</mo>
-	<mn>-30</mn>
-	<mo>)</mo>
-	<mo>*</mo>
-	<mo>(</mo>
-	<mn>-7</mn>
-	<mo>)</mo>
-	<mo>=</mo>
-	<mn>210</mn>
-</math>
-<math>
-	<msub>
-		<mrow>
-			<mo>(</mo>
-			<msub>
-				<mi>x</mi>
-				<mi>i</mi>
-			</msub>
-			<mo>-</mo>
-			<mi>x</mi>
-			<mo>)</mo>
-		</mrow>
-		<mn>2</mn>
-	</msub>
-	<mo>*</mo>
-	<msub>
-		<mrow>
-			<mo>(</mo>
-			<msub>
-				<mi>y</mi>
-				<mi>i</mi>
-			</msub>
-			<mo>-</mo>
-			<mi>y</mi>
-			<mo>)</mo>
-		</mrow>
-		<mn>2</mn>
-	</msub>
-	<mo>&rarr;</mo>
-	<mo>(</mo>
-	<mn>-25</mn>
-	<mo>)</mo>
-	<mo>*</mo>
-	<mo>(</mo>
-	<mn>-6</mn>
-	<mo>)</mo>
-	<mo>=</mo>
-	<mn>150</mn>
-</math>
-<math>
-	<msub>
-		<mrow>
-			<mo>(</mo>
-			<msub>
-				<mi>x</mi>
-				<mi>i</mi>
-			</msub>
-			<mo>-</mo>
-			<mi>x</mi>
-			<mo>)</mo>
-		</mrow>
-		<mn>3</mn>
-	</msub>
-	<mo>*</mo>
-	<msub>
-		<mrow>
-			<mo>(</mo>
-			<msub>
-				<mi>y</mi>
-				<mi>i</mi>
-			</msub>
-			<mo>-</mo>
-			<mi>y</mi>
-			<mo>)</mo>
-		</mrow>
-		<mn>3</mn>
-	</msub>
-	<mo>&rarr;</mo>
-	<mo>(</mo>
-	<mn>-15</mn>
-	<mo>)</mo>
-	<mo>*</mo>
-	<mo>(</mo>
-	<mn>-2</mn>
-	<mo>)</mo>
-	<mo>=</mo>
-	<mn>30</mn>
-</math>
-<math>
-	<msub>
-		<mrow>
-			<mo>(</mo>
-			<msub>
-				<mi>x</mi>
-				<mi>i</mi>
-			</msub>
-			<mo>-</mo>
-			<mi>x</mi>
-			<mo>)</mo>
-		</mrow>
-		<mn>4</mn>
-	</msub>
-	<mo>*</mo>
-	<msub>
-		<mrow>
-			<mo>(</mo>
-			<msub>
-				<mi>y</mi>
-				<mi>i</mi>
-			</msub>
-			<mo>-</mo>
-			<mi>y</mi>
-			<mo>)</mo>
-		</mrow>
-		<mn>4</mn>
-	</msub>
-	<mo>&rarr;</mo>
-	<mo>(</mo>
-	<mn>-5</mn>
-	<mo>)</mo>
-	<mo>*</mo>
-	<mn>0</mn>
-	<mo>=</mo>
-	<mn>0</mn>
-</math>
-<math>
-	<msub>
-		<mrow>
-			<mo>(</mo>
-			<msub>
-				<mi>x</mi>
-				<mi>i</mi>
-			</msub>
-			<mo>-</mo>
-			<mi>x</mi>
-			<mo>)</mo>
-		</mrow>
-		<mn>5</mn>
-	</msub>
-	<mo>*</mo>
-	<msub>
-		<mrow>
-			<mo>(</mo>
-			<msub>
-				<mi>y</mi>
-				<mi>i</mi>
-			</msub>
-			<mo>-</mo>
-			<mi>y</mi>
-			<mo>)</mo>
-		</mrow>
-		<mn>5</mn>
-	</msub>
-	<mo>&rarr;</mo>
-	<mn>10</mn>
-	<mo>*</mo>
-	<mn>3</mn>
-	<mo>=</mo>
-	<mn>30</mn>
-</math>
-<math>
-	<msub>
-		<mrow>
-			<mo>(</mo>
-			<msub>
-				<mi>x</mi>
-				<mi>i</mi>
-			</msub>
-			<mo>-</mo>
-			<mi>x</mi>
-			<mo>)</mo>
-		</mrow>
-		<mn>6</mn>
-	</msub>
-	<mo>*</mo>
-	<msub>
-		<mrow>
-			<mo>(</mo>
-			<msub>
-				<mi>y</mi>
-				<mi>i</mi>
-			</msub>
-			<mo>-</mo>
-			<mi>y</mi>
-			<mo>)</mo>
-		</mrow>
-		<mn>6</mn>
-	</msub>
-	<mo>&rarr;</mo>
-	<mn>24</mn>
-	<mo>*</mo>
-	<mn>5</mn>
-	<mo>=</mo>
-	<mn>120</mn>
-</math>
-<math>
-	<msub>
-		<mrow>
-			<mo>(</mo>
-			<msub>
-				<mi>x</mi>
-				<mi>i</mi>
-			</msub>
-			<mo>-</mo>
-			<mi>x</mi>
-			<mo>)</mo>
-		</mrow>
-		<mn>7</mn>
-	</msub>
-	<mo>*</mo>
-	<msub>
-		<mrow>
-			<mo>(</mo>
-			<msub>
-				<mi>y</mi>
-				<mi>i</mi>
-			</msub>
-			<mo>-</mo>
-			<mi>y</mi>
-			<mo>)</mo>
-		</mrow>
-		<mn>7</mn>
-	</msub>
-	<mo>&rarr;</mo>
-	<mn>41</mn>
-	<mo>*</mo>
-	<mn>7</mn>
-	<mo>=</mo>
-	<mn>287</mn>
-</math>
-<math>
-	<mn>210</mn>
-	<mo>+</mo>
-	<mn>150</mn>
-	<mo>+</mo>
-	<mn>30</mn>
-	<mo>+</mo>
-	<mn>0</mn>
-	<mo>+</mo>
-	<mn>30</mn>
-	<mo>+</mo>
-	<mn>120</mn>
-	<mo>+</mo>
-	<mn>287</mn>
-	<mo>=</mo>
-	<mn>827</mn>
-</math>
-<math>
-	<mfrac>
-		<mn>827</mn>
-		<msqrt>
-			<mi>&Sigma;</mi>
-			<msup>
-				<mrow>
-				<mo>(</mo>
-				<msub>
-					<mi>x</mi>
-					<mi>i</mi>
-				</msub>
-				<mo>-</mo>
-				<mi>x</mi>
-				<mo>)</mo>
-				</mrow>
-				<mn>2</mn>
-			</msup>
-			<mi>&Sigma;</mi>
-			<msup>
-				<mrow>
-				<mo>(</mo>
-				<msub>
-					<mi>y</mi>
-					<mi>i</mi>
-				</msub>
-				<mo>-</mo>
-				<mi>y</mi>
-				<mo>)</mo>
-				</mrow>
-				<mn>2</mn>
-			</msup>
-		</msqrt>
-	</mfrac>
-</math>
+	<mathJax>
+		$$ (x_i - \overline{x})_1 * (y_i - \overline{y})_1 = -30 * (-7) = 210 $$
+		$$ (x_i - \overline{x})_2 * (y_i - \overline{y})_2 = -25 * (-6) = 150 $$
+		$$ (x_i - \overline{x})_3 * (y_i - \overline{y})_3 = -15 * (-2) = 30 $$
+		$$ (x_i - \overline{x})_4 * (y_i - \overline{y})_4 = -5 * 0 = 0 $$
+		$$ (x_i - \overline{x})_5 * (y_i - \overline{y})_5 = 10 * 3 = 30 $$
+		$$ (x_i - \overline{x})_6 * (y_i - \overline{y})_6 = 24 * 5 = 120 $$
+		$$ (x_i - \overline{x})_7 * (y_i - \overline{y})_7 = 41 * 7 = 287 $$
+		$$ 210 + 150 + 30 + 0 + 30 + 120 + 287 = 827 $$
+		$$ \frac{827}{\sqrt{[\sum(x_i - \overline{x})^2][\sum(y_i - \overline{y})^2]}}$$
+	</mathJax>
 <p>
 Now to find the denominator of the fraction, you first find all the sqaured values of x and y...
 </p>
-<math>
-	<mtext>Value of all&nbsp;</mtext>
-	<msup>
-		<mrow>
-			<mo>(</mo>
-			<msub>
-				<mi>x</mi>
-				<mi>i</mi>
-			</msub>
-			<mo>-</mo>
-			<mi>x</mi>
-			<mo>)</mo>
-		</mrow>
-		<mn>2</mn>
-	</msup>
-	<mtext>:</mtext>
-</math>
-<math>
-	<msup>
-		<mrow>
-			<mo>(</mo>
-			<mn>-30</mn>
-			<mo>)</mo>
-		</mrow>
-		<mn>2</mn>
-	</msup>
-	<mo>=</mo>
-	<mn>900</mn>
-</math>
-<math>
-	<msup>
-		<mrow>
-			<mo>(</mo>
-			<mn>-25</mn>
-			<mo>)</mo>
-		</mrow>
-		<mn>2</mn>
-	</msup>
-	<mo>=</mo>
-	<mn>625</mn>
-</math>
-<math>
-	<msup>
-		<mrow>
-			<mo>(</mo>
-			<mn>-15</mn>
-			<mo>)</mo>
-		</mrow>
-		<mn>2</mn>
-	</msup>
-	<mo>=</mo>
-	<mn>225</mn>
-</math>
-<math>
-	<msup>
-		<mrow>
-			<mo>(</mo>
-			<mn>-5</mn>
-			<mo>)</mo>
-		</mrow>
-		<mn>2</mn>
-	</msup>
-	<mo>=</mo>
-	<mn>25</mn>
-</math>
-<math>
-	<msup>
-		<mn>10</mn>
-		<mn>2</mn>
-	</msup>
-	<mo>=</mo>
-	<mn>100</mn>
-</math>
-<math>
-	<msup>
-		<mn>24</mn>
-		<mn>2</mn>
-	</msup>
-	<mo>=</mo>
-	<mn>576</mn>
-</math>
-<math>
-	<msup>
-		<mn>41</mn>
-		<mn>2</mn>
-	</msup>
-	<mo>=</mo>
-	<mn>1,681</mn>
-</math>
-<math>
-	<mtext>Value of all&nbsp;</mtext>
-	<msup>
-		<mrow>
-			<mo>(</mo>
-			<msub>
-				<mi>y</mi>
-				<mi>i</mi>
-			</msub>
-			<mo>-</mo>
-			<mi>y</mi>
-			<mo>)</mo>
-		</mrow>
-		<mn>2</mn>
-	</msup>
-	<mtext>:</mtext>
-</math>
-<math>
-	<msup>
-		<mrow>
-		<mo>(</mo>
-			<mn>-7</mn>
-		<mo>)</mo>
-		</mrow>
-		<mn>2</mn>
-	</msup>
-	<mo>=</mo>
-	<mn>49</mn>
-</math>
-<math>
-	<msup>
-		<mrow>
-		<mo>(</mo>
-			<mn>-6</mn>
-		<mo>)</mo>
-		</mrow>
-		<mn>2</mn>
-	</msup>
-	<mo>=</mo>
-	<mn>36</mn>
-</math>
-<math>
-	<msup>
-		<mrow>
-		<mo>(</mo>
-			<mn>-2</mn>
-		<mo>)</mo>
-		</mrow>
-		<mn>2</mn>
-	</msup>
-	<mo>=</mo>
-	<mn>4</mn>
-</math>
-<math>
-	<msup>
-		<mn>0</mn>
-		<mn>2</mn>
-	</msup>
-	<mo>=</mo>
-	<mn>0</mn>
-</math>
-<math>
-	<msup>
-		<mn>3</mn>
-		<mn>2</mn>
-	</msup>
-	<mo>=</mo>
-	<mn>9</mn>
-</math>
-<math>
-	<msup>
-		<mn>5</mn>
-		<mn>2</mn>
-	</msup>
-	<mo>=</mo>
-	<mn>25</mn>
-</math>
-<math>
-	<msup>
-		<mn>7</mn>
-		<mn>2</mn>
-	</msup>
-	<mo>=</mo>
-	<mn>49</mn>
-</math>
+	Now to find the denominator of the fraction, you first find all the sqaured values of x and y...
+	<mathJax>
+		$$ \text{Value of all: } (x_i − \overline{x})^2: $$ 
+		$$ (−30)^2 = 900 $$ 
+		$$ (−25)^2 = 625 $$
+		$$ (−15)^2 = 225 $$
+		$$ (−5)^2 = 25 $$
+		$$ 10^2 = 100 $$
+		$$ 24^2 = 5 76 $$
+		$$ 41^2 = 1,681 $$
+		$$ \text{Value of all: } (y_i − \overline{y})^2: $$ 
+		$$ (−7)^2 = 49 $$
+		$$ (−6)^2 = 36 $$
+		$$ (−2)^2 = 4 $$
+		$$ 0^2 = 0 $$
+		$$ 3^2 = 9 $$
+		$$ 5^2 = 25 $$
+		$$ 7^2 = 49 $$
+	</mathJax>
 <p>
 Next you add the values up...
 </p>
-<math>
-	<mtext>Value of &Sigma;</mtext>
-	<msup>
-		<mrow>
-			<mo>(</mo>
-			<msub>
-				<mi>x</mi>
-				<mi>i</mi>
-			</msub>
-			<mo>-</mo>
-			<mi>x</mi>
-			<mo>)</mo>
-		</mrow>
-		<mn>2</mn>
-	</msup>
-</math>
-<math>
-	<mn>900</mn>
-	<mo>+</mo>
-	<mn>625</mn>
-	<mo>+</mo>
-	<mn>225</mn>
-	<mo>+</mo>
-	<mn>25</mn>
-	<mo>+</mo>
-	<mn>100</mn>
-	<mo>+</mo>
-	<mn>576</mn>
-	<mo>+</mo>
-	<mn>1,681</mn>
-	<mo>=</mo>
-	<mn>4,132</mn>
-</math>
-<math>
-	<mtext>Value of &Sigma;</mtext>
-	<msup>
-		<mrow>
-			<mo>(</mo>
-			<msub>
-				<mi>y</mi>
-				<mi>i</mi>
-			</msub>
-			<mo>-</mo>
-			<mi>y</mi>
-			<mo>)</mo>
-		</mrow>
-		<mn>2</mn>
-	</msup>
-</math>
-<math>
-	<mn>49</mn>
-	<mo>+</mo>
-	<mn>36</mn>
-	<mo>+</mo>
-	<mn>4</mn>
-	<mo>+</mo>
-	<mn>0</mn>
-	<mo>+</mo>
-	<mn>9</mn>
-	<mo>+</mo>
-	<mn>25</mn>
-	<mo>+</mo>
-	<mn>49</mn>
-	<mo>=</mo>
-	<mn>172</mn>
-</math>
+	<mathJax>
+		$$ \text{Value of} \sum(x_i - \overline{x})^2 $$
+		$$ 900 + 625 + 225 + 25 + 100 + 576 + 1,681 = 4,132 $$
+		$$ \text{Value of} \sum(y_i - \overline{y})^2 $$
+		$$ 49 + 36 + 4 + 0 + 9 + 25 + 49 = 172 $$
+	</mathJax>
 <p>
 	Then you multiply the two sums together...
 </p>
-<math>
-	<mn>4,132</mn>
-	<mo>*</mo>
-	<mn>172</mn>
-	<mo>=</mo>
-	<mn>710,704</mn>
-</math>
+	<mathJax>
+		$$ 4,132 * 172 = 710,704 $$
+	</mathJax>
 <p>
 	This will be the radicand for the denominator...
 </p>
-<math>
-	<mfrac>
-		<mn>827</mn>
-		<msqrt>
-			<mn>710,704</mn>
-		</msqrt>
-	</mfrac>
-</math>
+	<mathJax>
+		$$ \frac{827}{\sqrt{710,704}}$$
+	</mathJax>
 <p>
 	Lastly, you calculate the square root of the radicand and divide...
 </p>
-<math>
-	<mtext>Since&nbsp;</mtext>
-	<msqrt>
-		<mn>710,704</mn>
-	</msqrt>
-	<mo>&asymp;</mo>
-	<mn>843</mn>
-</math>
-<math>
-	<mfrac>
-		<mn>827</mn>
-		<mn>843</mn>
-	</mfrac>
-	<mo>&asymp;</mo>
-	<mn>0.981</mn>
-</math> 
+	<mathJax>
+		$$ \text{Since} \sqrt{710,704} \approx 843 $$
+		$$ \frac{827}{843} \approx 0.981 $$
+	</mathJax>
 <p>
 The correlation coefficient between x and y is around 0.981, signifying a very strong covariance between the two variables.
 </p>

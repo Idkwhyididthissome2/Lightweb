@@ -1,0 +1,219 @@
+<!DOCTYPE html> 
+<html>
+	<head>
+	
+	</head>
+	<body> 
+		<h1>Boolean Algebra</h1>
+			<h2>Introduction</h2>
+				<p>
+					Boolean algebra is a branch in discrete mathematics that focuses on booleans, or true or false statements. It was first invented as a branch in algebra by George Boole in 1847 then later established further by Augustus De Morgan.
+				</p>
+			<h2>History of Boolean Algebra</h2>
+				<p>
+					Boolean algebra was first invented in 1847 by George Boole, an English mathematician and professor in Queen’s College. The first ideas of a boolean are found within Boole’s book, <i>The Mathematical Analysis of Logic</i> in 1847 where he connected algebra to logical problems, hence why his foundation of mathematics is called “Boolean Algebra”.
+
+				</p>
+				<p>
+					The idea of a boolean was cemented into mathematics through Boole’s second book called <i>An Investigation of the Laws and Thought</i> which was meant to be the successor of his previous book. Then in 1847, a colleague and other professor named Augustus De Morgan built upon Boole’s logic and established the De Morgan Laws the same year in his book called <i>Formal Logic: or, The Calculus of Inference, Necessary and Probable</i> which established relationships and patterns of booleans.
+				</p>
+				<div class="note">
+					<p></p>
+					<p>Booleans were named after George Boole with -an at the end.</p>
+				</div>
+			<h2>Booleans</h2>
+				<p>
+					<b>Booleans</b> in discrete mathematics are represented as true or false statements, they can also be represented as zeros and ones as binary numbers. For most conditions, only one boolean can be stated as something like, “Is it sunny?” or “Is it April Fools?”...
+				</p>
+				<img src="../Images/BoolAlgebra.img1.png">
+				<p>
+					However in some conditions, two or more booleans may be stated like the combination of the previous two being, “Is it sunny AND is it April Fools?” or “Is it Autumn OR Winter?” These are called compound booleans which are multiple booleans combined into one with logical operations. Any expression that either returns as true or false is called a boolean expression, like 7 &gt; 5 evaluates to true while 20 &lt; 19 evaluates to false.
+				</p>
+				<div class="note">
+					<p></p>
+					<p>Binary is a number system where numbers are represented in 0's and 1's.</p>
+				</div>
+			<h2>Logical Operations</h2>
+				<p>
+					In a compound boolean, there are logical operations which are keywords like AND, OR, or NOT (there are more types, but these three are the fundamental keywords). They can be used to combine booleans and help make a boolean expression more specific like, “Is it December and it is the 25th?” or “Is there rain and lightning outside?”...
+				</p>
+				<p>
+					A boolean expression containing logical operations can also be represented with a truth table where the boolean expression and the evaluation of said expression are shown.
+				</p>
+				<table>
+					<tr>
+						<td>A</td>
+						<td>True</td>
+					</tr>
+					<tr>
+						<td>B</td>
+						<td>False</td>
+					</tr>
+					<tr>
+						<td>A AND B</td>
+						<td>False</td>
+					</tr>
+					<tr>
+						<td>A OR B</td>
+						<td>True</td>
+					</tr>
+					<tr>
+						<td>NOT A OR B</td>
+						<td>False</td>
+					</tr>
+				</table>
+				<h3>Negation</h3>
+					<p>
+						Negation is a logical operation when a boolean is NOT true or in other words false represented as the keyword, "NOT". Negation is shown (A being a boolean) as ~A, &not;A, and Ā.
+					</p>
+					<table>
+						<tr>
+							<td><i>A</i></td>
+							<td>Is A true?</td>
+						</tr>
+						<tr>
+							<td>&not;<i>A</i></td>
+							<td>Is A false?</td>
+						</tr>
+					</table>
+					<br>
+					<example>Truth Table of Negation</example>
+					<table>
+						<tr>
+							<td>A</td>
+							<td>&not;A</td>
+						</tr>
+						<tr>
+							<td>True</td>
+							<td>False</td>
+						</tr>
+						<tr>
+							<td>False</td>
+							<td>True</td>
+						</tr>
+					</table>
+					<img src="../Images/BoolAlgebra.img2.png">
+				<h3>Conjunction</h3>
+					<p>
+						Conjunction is the logical operation when two booleans have to be true in order for the boolean conjunction itself has to be true represented as the keyword, "AND". A conjunction is denoted as two booleans, lets say A and B, as A &and; B.
+					</p>
+					<table>
+						<tr>
+							<td><i>A</i> &and; <i>B</i></td>
+							<td>Is A and B true?</td>
+						</tr>
+						<tr>
+							<td>&not;<i>A</i> &and; <i>B</i></td>
+							<td>Is A false and B true?</td>
+						</tr>
+					</table>
+					<br>
+					<p>
+						Conjunction can also be represented with a dot product, &dot;...
+					</p>
+					<example>Truth Table of Conjunction</example>
+					<table>
+						<tr>
+							<td>A</td>
+							<td>True</td>
+						</tr>
+						<tr>
+							<td>B</td>
+							<td>False</td>
+						</tr>
+						<tr>
+							<td>A &dot; B</td>
+							<td>False</td>
+						</tr>
+						<tr>
+							<td>A &dot; &not;B</td>
+							<td>True</td>
+						</tr>
+					</table>
+					<img src="../Images/BoolAlgebra.img3.png">
+				<h3>Disjunction</h3>
+					<p>
+						Disjunction is the logical operation when one out of many booleans has to be true in order for the disjunction to be true represented as the keyword, "OR" or with the symbol &or;, in between two booleans...
+					</p>
+					<table>
+						<tr>
+							<td><i>A</i> &or; <i>B</i></td>
+							<td>Is A or B true?</td>
+						</tr>
+						<tr>
+							<td>&not;<i>A</i> &or; &not;<i>B</i></td>
+							<td>Is A false or B false?</td>
+						</tr>
+					</table>
+					<example>Truth Table of Disjunction</example>
+					<table>
+						<tr>
+							<td>A</td>
+							<td>False</td>
+						</tr>
+						<tr>
+							<td>B</td>
+							<td>True</td>
+						</tr>
+						<tr>
+							<td>A &or; B</td>
+							<td>True</td>
+						</tr>
+						<tr>
+							<td>&not;A &or; &not;B</td>
+							<td>True</td>
+						</tr>
+					</table>
+					<img src="../Images/BoolAlgebra.img4.png">
+			<h2>De Morgan Laws</h2>
+				<p>
+					The De Morgan laws, invented by Augustus De Morgan are a set of rules and distribution formulas that booleans follow.
+				</p>
+				<h3>Negative of a Conjunction</h3>
+					<p>
+						One particular example of the De Morgan laws is the negative (NOT) of a conjunction...
+					</p>
+					<example>
+						&not;(A &and; B)
+					</example>
+					<p>
+						With the negative of a conjunction, the signs of the two booleans inside of the conjunction are swapped and the conjunction sign, &and; or AND, is swapped with &or; or the keyword OR...
+					</p>
+					<example>
+						&not;(A &and; B) &rarr; &not;A &or; &not;B
+					</example>
+					<p>
+						So this boolean expression in semantic form is "A AND B is false &rarr; A or B is false"...
+					</p>
+					<example>
+						&not;(A &and; B) &rarr; &not;A &or; &not;B
+					</example>
+					<example>
+						"A AND B is false &rarr; A is false OR B is false"
+					</example>
+				<h3>Negative of a Disjunction</h3>
+					<p>
+						Another of one of De Morgan's laws is the negative of a disjunction...
+					</p>
+					<example>
+						&not;(A &or; B)
+					</example>
+					<p>
+						It works similarily to the negative of a conjunction only instead the OR (&or;) sign is swapped with an AND (&and;) sign, the swapping of the signs of both boolean still applies...
+					</p>
+					<example>
+						&not;(A &or; B) &rarr; &not;A &and; &not;B
+					</example>
+					<p>
+						So this boolean expression in semantic form is "A OR B is false &rarr; A is false AND B is false".
+					</p>
+					<example>
+						"A OR B is false &rarr; A is false AND B is false"
+					</example>
+			<h2>Application of Booleans</h2>
+				<p>
+					Booleans themselves have been applied to many different areas of science. One particular example is computer science where booleans, or shortened to bool is commonly used in many imperative langauges like Python, Javascript, Java, C++, just to name a few. Booleans are also seen in logic gates, which are in digital electronics and some of the logic gates directly are related to the three logical functions mentioned as some are called OR, AND, and NOT, combinations of the three can also be found like NOR (Not or) NAND (Not and).
+				</p>
+		<script src="../Important/DigitalClock.js"></script>
+	</body>
+</html>

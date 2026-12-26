@@ -20,54 +20,42 @@ To get the Root Mean Sqaure from a set of numbers, there are a few steps you wou
 <example>2. Add all the products up into one sum.</example>
 <example>2. Find the average the sum.</example>
 <example>3. Sqaure root the average.</example>
-<math>
-  <msqrt>
-    <mfrac>
-      <mrow>
-        <mo>&#x2211;</mo>
-        <mrow>
-            <mrow>
-            </mrow>
-        </mrow>
-        <msup>
-          <msub>
-            <mi>x</mi>
-            <mi>i</mi>
-          </msub>
-          <mn>2</mn>
-        </msup>
-      </mrow>
-      <mi>n</mi>
-    </mfrac>
-  </msqrt>
-</math>
+<mathJax>
+	$$ X_{RMS} = \sqrt{\frac{\overset{n}{\underset{i = 0}{\sum}} x_i^2}{n}} $$ 
+</mathJax>
 <h2>Example</h2>
 <p>
 An example of finding a quadratic mean would be a set of numbers like this one…
-</p>
-<example>10, 11, 11, 16, 20, 25</example>
+<mathJax>
+	$$ 10, 11, 11, 16, 20, 25 $$ 
+</mathJax>
 <p>
 The first step is to square every number in the set and add them up…
 </p>
-<example>10<sup>2</sup> = 100</example>
-<example>11<sup>2</sup> * 2 = 121 * 2 = 242</example>
-<example>16<sup>2</sup> = 256</example>
-<example>20<sup>2</sup> = 400</example>
-<example>25<sup>2</sup> = 625</example>
-<example>100 + 242 = 342</example>
-<example>342 + 256 = 598</example>
-<example>598 + 400 = 998</example>
-<example>998 + 625 = 1623</example>
+<mathJax>
+	$$ 10^2 = 100 $$
+	$$ 11^2 * 2 = 121 * 2 = 242 $$
+	$$ 16^2 = 256 $$
+	$$ 20^2 = 400 $$
+	$$ 25^2 = 625 $$
+	$$ 100 + 242 = 342 $$
+	$$ 342 + 256 = 598 $$
+	$$ 598 + 400 = 998 $$
+	$$ 998 + 625 = 1623 $$
+</mathJax>
 <p>
 Next is to find the mean of those squares which can be done by adding them up and dividing the sum (1623) by the amount of numbers in the sum (6)...
 </p>
-<example>1623 / 6 = 270.5</example>
+<mathJax>
+	$$ \frac{1623}{6} = 270.5 $$
+</mathJax>
 <p>
 The final step is to square root the mean to get the Quadratic Mean…
 </p>
-<example>RMS<sup>2</sup> = 270.5</example>
-<example>RMS = &radic;270.5</example>
-<p>
+<mathJax>
+	$$ (X_{RMS})^2 = 270.5 $$
+	$$ X_{RMS}= \sqrt{270.5} $$
+</mathJax>
 The final quadratic mean of this set of numbers is the square root of 270.5 or approximately 16.4469.
 </p>
 <iframe src="../Reference%20HTML/QuadraticMeanCalculator.html" class="articleSimulation"></iframe>

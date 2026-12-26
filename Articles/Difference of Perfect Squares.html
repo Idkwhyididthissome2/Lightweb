@@ -1,0 +1,156 @@
+<!DOCTYPE html> 
+<html>
+	<head></head>
+	<body> 
+		<h1>Difference of Perfect Squares</h2>
+			<h2>Introduction</h2>
+				<p>In algebra, the difference of perfect squares is a mathematical pattern in which the binomial a2 - b2 can be factored into (a - b)(a + b)...</p>
+				<mathJax> $$ a^2 - b^2 = (a + b)(a - b) $$</mathJax>
+				<p>In order for this theorem to be true, a and b have to be perfect squares, meaning that they have to be equal to some integer squared.</p>
+			<h2>Perfect Square Numbers</h2>
+				<p>Perfect square numbers (or just perfect squares) are numbers that can be factored down to a single integer squared, hence the name, “perfect square”. Examples of perfect squares include 1, 4, 9, 16, 25, 36 and so on…</p>
+				<example>1</example>
+				<table>
+					<tr>
+						<td>1</td>
+					</tr>
+				</table>
+				<example>4</example>
+				<table>
+					<tr>
+						<td>1</td>
+						<td>2</td>
+					</tr>
+					<tr>
+						<td>3</td>
+						<td>4</td>
+					</tr>
+				</table>
+				<example>9</example>
+				<table>
+					<tr>
+						<td>1</td>
+						<td>2</td>
+						<td>3</td>
+					</tr>
+					<tr>
+						<td>4</td>
+						<td>5</td>
+						<td>6</td>
+					</tr>
+					<tr>
+						<td>7</td>
+						<td>8</td>
+						<td>9</td>
+					</tr>
+				</table>
+				<example>16</example>
+				<table>
+					<tr>
+						<td>1</td>
+						<td>2</td>
+						<td>3</td>
+						<td>4</td>
+					</tr>
+					<tr>
+						<td>5</td>
+						<td>6</td>
+						<td>7</td>
+						<td>8</td>
+					</tr>
+					<tr>
+						<td>9</td>
+						<td>10</td>
+						<td>11</td>
+						<td>12</td>
+					</tr>
+					<tr>
+						<td>13</td>
+						<td>14</td>
+						<td>15</td>
+						<td>16</td>
+					</tr>
+				</table>
+			<h2>Application of the Difference of Perfect Squares</h2>
+				<p>The difference of perfect squares can be applied in algebra to simplify polynomial expressions. For example, one variable named x is raised to the 2nd power that is added by a perfect square…</p>
+				<mathJax> $$ x^2 + 25 $$ </mathJax>
+				<p>For simplicity, x^2 will have a coefficient of 1...</p>
+				<mathJax> $$ 1x^2 + 25 $$ </mathJax>
+				<p>Recall the general formula…</p>
+				<mathJax> $$ a^2 - b^2 = (a - b)(a + b) $$</mathJax>
+				<p>In order to find (a - b)(a + b), both the square roots of the coefficient of x and 25 have to be known...</p>
+				<mathJax> $$ \sqrt{25} = 25 $$ </mathJax>
+				<mathJax> $$ \sqrt{x^2} = x $$ </mathJax>
+				<p>Now that both the square roots are known, then they can be substituted with a and b from the general form…</p>
+				<mathJax> $$ x^2 - 25 = (a - b)(a + b) \longrightarrow x^2 - 25 = (x - 5)(x + 5) $$ </mathJax>
+				<p>So the factored form of x^2 - 25 is (x - 5)(x + 5).</p>
+			<h2>Powers Greater Than Two</h2>
+				<p>The difference of perfect squares can also be applied to a binomial that has multiple exponents greater than two like this example…</p>
+				<mathJax> $$ 25 - 36x^4 $$ </mathJax>
+				<p>Unlike the coefficients, the exponents of each term doesn’t have to be a perfect square and instead need to be even. First, let's rewrite this binomial in a<sup>2</sup> - b<sup>2</sup> format…</p>
+				<mathJax> $$ 25 - 36x^4 \longrightarrow -36x^4 - 25 $$ </mathJax>
+				<p>Now find the square root of each coefficient/term…</p>
+				<mathJax> $$ \sqrt{25} = 5 $$ </mathJax>
+				<mathJax> $$ \sqrt{36x^4} $$</mathJax>
+				<mathJax> $$ \text{The -36 coefficient is positive to avoid imaginary numbers.} $$</mathJax>
+				<mathJax>$$ \rightarrow \sqrt{36x^4} = \sqrt{36} * \sqrt{x^4} $$</mathJax>
+				<mathJax>$$ = 6x^2 $$</mathJax>
+				<p>The factored form of 25 - 36x^4 is…</p>
+				<mathJax> $$ 25 - 36x^4 = (5 - 6x^2)(5 + 6x^2) $$ </mathJax>
+			<h2>Proving The Difference of Perfect Squares</h2>
+				<p>The difference of perfect squares can be proven algebraically…</p>
+				<mathJax> $$ a^2 - b^2 = (a + b)(a - b) $$ </mathJax>
+				<p>By evaluating the right side of the equation, both sides are equal to each other. Let's do this by using an area model…</p>
+				<mathJax>
+					$$
+					\begin{array}{|c|c|c|}
+						\hline
+						& a & b \\
+						\hline
+						a &  &  \\
+						\hline
+						-b  &   &   \\
+						\hline
+						\end{array}
+						\quad
+					$$
+				</mathJax>
+				<p>Lets multiply each term within the area model...</p>
+				<mathJax>
+					$$
+					\begin{array}{|c|c|c|}
+						\hline
+						& a & b \\
+						\hline
+						a & a^2 & ab \\
+						\hline
+						-b  & -ab  & -b^2 \\
+						\hline
+						\end{array}
+						\quad
+						(a + b)(a - b) = a^2 + ab - ab - b^2
+					$$
+				</mathJax>
+				<p>Since there is a positive and negative product of <i>ab</i>, they cancel out...</p>
+				<mathJax>
+					$$
+					\begin{array}{|c|c|c|}
+						\hline
+						& a & b \\
+						\hline
+						a & a^2 & ab \\
+						\hline
+						-b  & -ab  & -b^2 \\
+						\hline
+						\end{array}
+						\quad
+						(a + b)(a - b) = a^2 \cancel{+ ab - ab} - b^2
+					$$
+					$$
+						(a + b)(a - b) = a^2  - b^2
+					$$
+				</mathJax>
+				<p>From this area model, the expression (a + b)(a - b) is equal to a<sup>2</sup> - b<sup>2</sup>, deriving the difference of perfect squares.</p>
+		<script src="../Important/DigitalClock.js"></script>
+	</body>
+</html>

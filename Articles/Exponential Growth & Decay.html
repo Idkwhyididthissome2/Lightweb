@@ -20,7 +20,9 @@ These are hypothetical numbers, not actual recordings in population.
 <p>
 The population growth is currently unknown as a place's population exponentially grows over time.
 </p>
-<example>y(t) = Ae<sup>kt</sup></example>
+<mathJax>
+	$$ y(t) = Ae^{kt} $$
+</mathJax>
 <example>This is the formula for estimating the population of New York in 2020 by using the values from 2010 to 2015.
 <br>y(t) represents the final value of the multiplication<br>
 <br> A represents the initial population in this case 14 million.<br>
@@ -38,30 +40,40 @@ Exponential Decay is the opposite of exponential growth where an amount exponent
 <p>
 To calculate the two missing values in both of these problems we would have to use the formula Ae to the power of kt. Let's solve the City population problem first. We can see that in 2010, the city’s population was 14 million and five years later the population grew from 14 million to 16 million. We can replace A from the formula with 14…
 </p>
-<example>14e<sup>kt</sup></example>
+<mathJax>
+	$$ 14e^{kt} $$
+</mathJax>
 <p>
 Why 14 and not 14,000,000? Since numbers beyond the thousands are too big to calculate properly, it’s highly recommended just to put the number and not the extra zeros. Also no matter if you put the extra zeros or not, the answers are the same.
 </p>
 <p>
 Since e in this equation is approximately 2.718, there is no need to calculate it since we already know its value. Next step is to calculate the natural logarithm of the second number divided by the first number. We can see that the second number is 16 and the first is 14 (from the last step). Now by calculating the natural logarithm of 16/14, it is approximately…
 </p>
-<example>ln(16/14) = 0.134</example>
+<mathJax>
+	$$ ln \left(\frac{16}{14} \right) = 0.134 $$
+</mathJax>
 <p>
 For approximation, I recommend to take the first three digits behind the zero, if the third digit is bigger than 5, round up, then divide by the amount of time that they are apart from each other…
 </p>
-<example>0.134 / 5 Years
-<br><br>0.134 / 5 = 0.0267
-<br><br>0.0267 = k</example>
+<mathJax>
+	$$ \rightarrow \frac{0.134}{5 \ \text{years}} $$
+	$$ \rightarrow \frac{0.134}{5} = 0.0267 $$
+	$$ k = 0.0267$$
+</mathJax>
 <p>
 Now that we have found the value of k, we can find the value of t which is the difference in time between the unknown value and the first known value…
 </p>
-<example>2020 - 2010 = 10
-10 = t</example>
+<mathJax>
+	$$ 2020 - 2010 = 10 $$
+	$$ t = 10 $$
+</mathJax>
 <p>
 The unit in time doesn’t matter, just subtract the first number from the third, unknown value that you are trying to figure out...
 </p>
-<example>14e<sup>0.0267 * 10</sup>
-<br><br>14e<sup>0.267</sup> ≈ 18.285 ≈ 18.3 ≈ 18</example>
+<mathJax>
+	$$ 14e^{0.0267 * 10} $$
+	$$ 14e^{0.267} \approx 18.285 \approx 18.3 \approx 18 $$
+</mathJax>
 <p>
 The final city population in 2020 is 18 million (over 18 million if you don’t consider the estimation)...
 </p>
@@ -73,28 +85,31 @@ The final city population in 2020 is 18 million (over 18 million if you don’t 
 <p>
 Putting Everything together...
 </p>
-<example>14e<sup>0.0267 * 10</sup>
-14e<sup>0.267</sup> ≅ 18</example>
+<mathJax>
+	$$ 14e^{0.0267 * 10} \rightarrow 14e^{0.267} \cong 18 $$
+</mathJax>
 <p>
 Now with this new formula, we can find the answer to the exponential decay problem…
 </p>
-<example>12e</example>
+<mathJax>
+	$$ 12e $$
+</mathJax>
 <p>
 12 is the initial number. 10.8 is the second number...
 </p>
-<example>ln(10.8/12) = -0.105 / 1 = -0.105
-<br><br>You would have to use an online or physical calculator.
-<br><br>Also the divisor is 1 because the time difference is 1.
-<br><br>12e<sup>-0.105 * 10</sup>
-<br><br>12e<sup>-1.05</sup> = 4.199 ≈ 4.2</example>
+<mathJax>
+	$$ ln \left(\frac{10.8}{12} \right) = -\frac{0.105}{1} = 0.105 $$
+</mathJax>
 <p>
 The exponential growth/decay rate can also be solved by another formula which is this…
 </p>
-<example>f(x) = a(1 + r)<sup>x</sup>
-<br><br>f(x) represents the exponential growth rate function
-<br><br>a represents the initial number
-<br><br>r represents the growth rate,
-<br><br>x represents the time intervals.</example>
+<mathJax>
+	$$ f(x) = a(1 + r)^x $$
+</mathJax>
+<example>f(x) represents the exponential growth rate function. </example>
+<example>a represents the initial number. </example>
+<example>r represents the growth rate. </example>
+<example>x represents the time intervals.</example>
 <p>
 Let's say that the value that we are solving is the exponential growth/decay rate of two dates and numbers…
 </p>
@@ -104,24 +119,35 @@ Let's say that the value that we are solving is the exponential growth/decay rat
 <p>
 We can tell immediately that this problem is an exponential growth equation since the later date contains a larger number. We can already substitute a for 3ft…
 </p>
-<example>3(1 + r)<sup>x</sup></example>
+<mathJax>
+	$$ 3(1 + r)^x $$
+</mathJax>
 <p>
 Now what makes this formula drastically different from the general formula a times e to the power of kt, there are two separate formulas, first is the one above which is another way to figure out an unknown value, another is to find the growth rate of an exponential growth/decay problem…
 </p>
-<example>r = (Last Value / First Value)<sup>(1/x)</sup></example>
+<mathJax>
+	$$ r = \left(\frac{\text{Last Value}}{\text{First Value}}\right)^{\frac{1}{x}} $$
+</mathJax>
 <p>
 We can immediately figure out the last value and the first value by looking at the equation, we can see that the first value is 3 and the other is 237…
 </p>
-<example>r = (237 / 3)<sup>(1/x)</sup></example>
+<mathJax>
+	$$ r = \left(\frac{237}{3}\right)^\frac{1}{6}$$
+</mathJax>
 <p>
 Now x represents the time difference between the ending and the first value in this problem. The time difference is 6 years…
 </p>
-<example>r = (237 / 3)<sup>(⅙)</sup></example>
+<mathJax>
+	$$ r = \left(\frac{237}{3}\right)^\frac{1}{6}$$
+</mathJax>
 <p>
 Now we can calculate the growth rate of this problem…
 </p>
-<example>237 / 3 = 79
-<br><br>r = 79<sup>1/6</sup> 
+<mathJax>
+	$$ r = \left(\frac{237}{3}\right) = 79$$
+	$$ r = 79^{\frac{1}{6}}$$
+</mathJax>
+<example>
 <br><br>79 to the power of ⅙ is approximately 2.071
 <br><br>2.071 - 1 = 1.071</example>
 <example>
@@ -132,21 +158,30 @@ Remember to subtract one from the exponentiation result. If you don’t do this,
 <p>
 Now that we found the value of r, we can substitute the growth rate as a decimal…
 </p>
-<example>3(1 + 1.071)<sup>x</sup></example>
+<mathJax>
+	$$ 3(1 + 1.071)^x $$
+</mathJax>
 <p>
 X equals 6 since the time difference is 6 years...
 </p>
-<example>3(2.071)<sup>6</sup> = 236.7</example>
+<mathJax>
+	$$ 3(2.071)^6 \approx 236.7 $$
+</mathJax>
 <p>
 Remember that an answer is always not an exact whole number, but if we can round it to the nearest whole number that is the last value in this problem 237, we are correct.
 </p>
-<example>236.7 ≈ 237</example>
+<mathJax>
+	$$ 236.7 \approx 237 $$
+</mathJax>
 <p>
 It’s very close to 237 which means that we are correct, of course you can use a calculator to further confirm that you’re right.
 Now the last formula that can be used to solve exponential growth or decay is this…
 </p>
-<example>ab<sup>x</sup>
-<br><br>A represents the initial number 
+<mathJax>
+	$$ ab^x $$
+</mathJax>
+<example>
+A represents the initial number 
 <br><br>B represents the growth rate
 <br><br>X represents the time intervals.</example>
 <p>
@@ -158,27 +193,39 @@ Let's say that a pond that has been recently populated with algae has had an alg
 <p>
 We can already see that a can be substituted with 100…
 </p>
-<example>100b<sup>x</sup></example>
+<mathJax>
+	$$ 100b^x $$
+</mathJax>
 <p>
 We now say that the final value is equal to this…
 </p>
-<example>3,280 = 100b<sup>x</sup></example>
+<mathJax>
+	$$ 3,280 = 100b^x $$
+</mathJax>
 <example>We divide 3,280 by 100</example>
-<example>32.8 = b<sup>x</sup></example>
+<mathJax>
+	$$ b^x = 32.8 $$
+</mathJax>
 <p>
 X equals 2 because the time difference between the two values is 2 years...
 </p>
-<example>32.8 = b<sup>2</sup></example>
+<mathJax>
+	$$ b^2 = 32.8 $$
+</mathJax>
 <p>
 Now we cancel out the exponentiation with b by square rooting both numbers...
 </p>
-<example>&radic;32.8 = b</example>
-<example>5.727 = b</example>
+<mathJax>
+	$$ \sqrt{b^2} = \sqrt{32.8}$$
+	$$ b = 5.727$$
+</mathJax>
 <example>32.8 rooted is approximately 5.727, not exactly.</example>
 <p>
 Now we can put this value back into the function
 </p>
-<example>100(5.727)<sup>2</sup> = 3279.9 ≈ 3280</example>
+<mathJax>
+	$$ 100(5.727)^2 = 3279.9 \approx 3280 $$
+</mathJax>
 <p>
 Since the number is very close to 3280, it is correct.
 </p>
