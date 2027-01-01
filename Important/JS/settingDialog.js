@@ -3,6 +3,7 @@
 	Latest Update: Version 12, 12/25/26
 */
 
+let isClosed = true;
 const settingDialog = document.createElement("dialog");
 settingDialog.id = "settingDialog";
 settingDialog.style.display = "none";
@@ -151,7 +152,7 @@ settingDialog.innerHTML = `
 		</div>
 		<div id="OtherSettings">
 			<h1>Other Settings</h1>
-			<h3>↓ For Darker Screen Types ↓</h3>
+			<h3>&darr; For Darker Screen Types &darr;</h3>
 			<div> 
 				<button id="image-inversion-button" class="settingButton" style="background-color: var(--ImageInvertButton); color: var(--ImageInvertTextColor)">Toggle Image Color Inversion</button>
 			</div>
@@ -181,6 +182,8 @@ document.addEventListener("keydown", (e) => {
 });
 
 function openSettings(){
+	if(isSpecial || !isClosed) return;
+	isClosed = false;
 	settingDialog.style.animation = "settingsScroll 0.6s ease-out";
 	settingDiv.style.animation = "settingsSwipe 0.5s ease-in-out";
 	settingDialog.showModal();
@@ -205,6 +208,11 @@ Array.from(settingSections.children).forEach(button => {
 });
 
 exitBtn.addEventListener("click", () => {
+	if(isClosed){
+		return;
+	} else {
+		isClosed = true;
+	};
 	if(settingDiv.style.display == "block"){
 		settingDiv.animate([
 			{ transform: "scaleX(1) scaleY(1)" },

@@ -1,10 +1,333 @@
 <!DOCTYPE html> 
-<html>
+<html id="SLT-PROG">
 	<head>
 	
 	</head>
 	<body> 
 		<h1>Programming</h1>
+			<h2>Introduction</h2>
+				<p>In computer science, programming is the creation of a set of instructions written by a person, called the programmer for the computer to execute via a compiler. Each program may be written in a different way when compared to others, take these two programs for example...</p>
+				<div class="programDiv">
+					<div>
+						<p>print("Hello World!")</p>
+					</div>
+					<div>
+						<p>#include &lt; iostream &gt;</p>
+						<p>int main(){</p>
+						<p>/t std::cout << "Hello World";</p>
+					</div>
+				</div>
+			<p>Notice how differently the programs printed the following phrases, “Hello World”. These programs are differently written as they are programmed in different <b>programming languages</b>, which is a group of strict rules that cover what and how symbols are typed.</p>
+		<h2>Program Pieces</h2>
+		<p>No matter what language a program is typed in, it will tend to always have a set of values, names, and functions that are repeatedly used throughout.</p>
+			<h3>Variables</h3>
+			<p>
+				The most important and commonly used example of one of these values are <b>variables</b>, which are memory locations that store values like numbers, letters, and or symbols. A common representation of a variable is a box that contains something, a number or name…
+			</p>
+			<img src="../Images/Programming.img1.png">
+			<p>
+				In the box, the word, “Bob” is inside the box which is labeled “Name”. Each variable has the following…
+			</p>
+			<ul>
+				<li>A data type.</li>
+				<li>A value.</li>
+				<li>A name / identifier.</li>
+			</ul>
+				<h4>Data Types</h4>
+				<p>As stated before, data types are specific classifications that a variable can store. There are three types of data types, there are <b>primitive data types</b>, <b>composite data types</b>, and <b>user-defined data types</b>.</p>
+					<h5>Primitive Data Types</h5>
+						<p>
+							Primitive data types are the most basic types of data that a variable can store. The main types of primitive data are <b>integers</b>, <b>doubles</b>, <b>characters</b>, and <b>booleans</b>.
+						</p>
+						<h6>Integers</h6>
+							<p>
+								Integers like in mathematics are whole numbers, either positive or negative. In programming, the keyword “integer” is typically shortened to “int”...
+							</p>
+							<example>C++ &rarr; Java</example>
+							<div class="programDiv">
+								<div>
+									<p>int main(){</p>
+									<p>/t int age = 28;</p>
+									<p>/t return 0; </p>
+									<p>}</p>
+								</div>
+								<div>
+									<p>public void static main(String[] args){</p>
+									<p>/t int age = 28;</p>
+									<p>/t return 0; </p>
+									<p>}</p>
+								</div>
+							</div>
+							<p>
+								Integers in most programming languages can process whole numbers from -231 to 231 which are called <b>32 bit signed variables</b>. In some programming languages like C++ and Java, there may be more types of integers that can process either bigger or smaller numbers like long long which can store integers from a <b>64 bit system</b>, and short which can store integers from a <b>16 bit system</b>.
+							</p>
+						<h6>Doubles</h6>
+							<p>
+								A double is another data type in programming, commonly used for storing decimals from a 64 bit system...
+							</p>
+							<example>Java &rarr; Python</example>
+							<div class="programDiv">
+								<div>
+									<p>public void static main(String[] args){</p>
+									<p>/t double pi = 3.14;</p>
+									<p>/t return 0; </p>
+									<p>}</p>
+								</div>
+								<div>
+									<p>pi = 3.14</p>
+								</div>
+							</div>
+							<p>
+								However unlike integers, doubles are usually compared to floats which are an outdated way of storing decimal numbers.
+							</p>
+						<h6>Character</h6>	
+							<p>A character (shortened to “char”) is a data type that stores only one symbol, letter or number…</p>
+							<example>C++ &rarr; C</example>
+							<div class="programDiv">
+								<div>
+									<p>#include < iostream ></p>
+									<p>using namespace std;</p>
+									<p></p>
+									<p>int main(){</p>
+									<p>/t int age = 28;</p>
+									<p>/t return 0; </p>
+									<p>}</p>
+								</div>
+								<div>
+									<p>#include < stdio.h ></p>
+									<p></p>
+									<p>int main(){</p>
+									<p>/t int age = 28;</p>
+									<p>/t return 0; </p>
+									<p>}</p>
+								</div>
+							</div>
+					<h5>Composite Data Types</h5>
+						<p>
+							Composite data types are more advanced data types than primitive data. Composite data is data that combines multiple instances of primitive data, all of which can be the same data type or not. An example of composite data are <b>arrays</b>, which are unchangeable sets of primitive values of the same data type…
+						</p>
+						<example>Python &rarr; C++</example>
+						<div class="programDiv">
+							<div>
+								<p>numbers = [1, 2, 3, 4, 5]</p>
+							</div>
+							<div>
+								<p>#include < iostream ></p>
+								<p>using namespace std;</p>
+								<p></p>
+								<p>int main(){</p>
+								<p>/t int arr[5] = {1, 2, 3, 4, 5};</p>
+								<p>/t return 0; </p>
+								<p>}</p>
+							</div>
+						</div>
+						<p>
+							A representation of composite data is a package which contains many smaller boxes (primitive values)...
+						</p>
+						<img src="../Images/Programming.img2.png">
+					<h5>User-Defined Data Types</h5>
+						<p>
+							User-defined data types are data types that are created by the programmer themselves. Like composite data, user-defined data can contain a group of primitive values. An example of user-defined data are <b>enums</b> or enumerations, which are sets of named <b>constants</b>…
+						</p>
+						<example>Python</example>
+						<div class="programDiv">
+							<div>
+								<p>class Season(Enum):</p>
+								<p>/t SPRING = 1</p>
+								<p>/t SUMMER = 2</p>
+								<p>/t AUTUMN = 3</p>
+								<p>/t WINTER = 4</p>
+							</div>
+						</div>
+			<h3>If Statements</h3>
+				<p>
+					If statements in a program are special blocks of code that only execute only when a certain condition, often a boolean, is met, usually a boolean or a mathematical statement…
+				</p>
+				<example>Python</example>
+				<div class="programDiv">
+					<div>
+						<p>x = 4 </p>
+						<p></p>
+						<p>if x > 5:</p>
+						<p>/t print("x is greater than 5.")</p>
+					</div>
+				</div>
+				<p>
+					If statements can also be extended to <b>if-else</b> statements and <b>if-else-if</b> statements, which are if statements with else statements that trigger if the first if-statement is false…
+				</p>
+				<example>C++ &rarr; Python</example>
+				<div class="programDiv">
+					<div>
+						<p>#include < iostream ></p>
+						<p>using namespace std;</p>
+						<p></p>
+						<p>int main() {</p>
+							<p>/t int x = 5;</p>
+							<p>/t if(x > 5){</p>
+								<p>/t /t cout << "x is greater than 5.";</p>
+							<p>/t } else if(x == 5){</p>
+								<p>/t /t cout << "x is equal to 5.";</p>
+							<p>/t } else {</p>
+								<p>/t /t cout << "x is less than 5.";</p>
+							<p>/t }</p>
+						<p>}</p>
+					</div>
+					<div>
+						<p>x = 4 </p>
+						<p></p>
+						<p>if x > 5:</p>
+						<p>/t print("x is greater than 5.")</p>
+						<p>elif x == 5:</p>
+						<p>/t print("x is equal to 5.")</p>
+						<p>else:</p>
+						<p>/t print("x is not greater than 5.")</p>
+					</div>
+				</div>
+			<h3>Loops</h3>
+				<p>Loops in programming are blocks of code that are executed a specific number of times. The two main types of loops are <b>while loops</b> and <b>for loops</b>. While loops are loops that continuously trigger their block of code while a condition is met…</p>
+				<example>Python</example>
+				<div class="programDiv">
+					<div>
+						<p>x = 5</p>
+						<p></p>
+						<p>while x > 1:</p>
+						<p>/t x -= 1</p>
+						<p>/t print(x)</p>
+					</div>
+					<div>
+						<p>for i in range(5):</p>
+						<p>/t print(5 - i)</p>
+					</div>
+				</div>
+				<p>
+					While loops are loops that continuously trigger their block of code while a condition is met…
+				</p>
+				<example>Python</example>
+				<div class="programDiv">
+					<div>
+						<p>age = 0</p>
+						<p></p>
+						<p>while age < 21:</p>
+						<p>/t age += 1</p>
+						<p>/t print(age)</p>
+					</div>
+				</div>
+				<p>
+					While loops are loops that continuously trigger their block of code while a condition is met…
+				</p>
+				<example>Python</example>
+				<div class="programDiv">
+					<div>
+						<p>for i in range(21):</p>
+						<p>/t x += 1</p>
+						<p>/t print(i)</p>
+					</div>
+				</div>
+				<p>
+					There are also <b>nested loops</b> which are loops inside of loops…
+				</p>	
+				<example>Python</example>
+				<div class="programDiv">
+					<div>
+						<p>for i in range(20):</p>
+						<p>/t for j in range(20):</p>
+						<p>/t/t print(i + j)</p>
+					</div>
+				</div>
+			<h3>Functions</h3>
+				<p>Functions in programming are special blocks of code that are <b>called</b>, or its name is typed out (usually with parentheses) and are used repeatedly within a program…</p>
+				<example>Java</example>
+				<div class="programDiv">
+					<div>
+						<p>public class Main {</p>
+							<p>/t public static void main(String[] args) {</p>
+								<p>/t/t int w = 3;</p>
+								<p>/t/t int h = 4;</p>
+								<p>/t/t System.out.println(getArea(w * h));</p>
+							<p>/t}</p>
+							<p>/t public getArea(int width, height){</p>
+								<p>/t/t return width * height;</p>
+							<p>/t}</p>
+						<p>}</p>
+					</div>
+				</div>
+		<h2>Compilers and Interpreters</h2>
+			<p>
+				In programming, compilers and interpreters are both used to translate and set up text written by a programmer into code that a machine can understand and interpret.
+			</p>
+			<h3>Compilers</h3>
+				<p>
+					Compilers are specially written programs that need <b>source code</b>, written by the programmer to then <b>compile</b> said program and turn it into an executable file (.exe) which machines can interpret and execute commands on. Commonly used languages like C, C++, Java, and Ruby rely on compilers for executing code within programs. Commonly used languages like C, C++, Java, and Ruby rely on compilers for executing code within programs.
+				</p>
+				<p>
+					The first step of a compiler is fetching source code, or plain text from the programmer. The second step is analyzing the entire program and checking for any errors. Then if the program is error-free, the third step is to convert each line into low-level machine code…
+				</p>
+				<img src="../Images/Programming.img3.png">
+			<h3>Interpreters</h3>
+				<p>
+					Interpreters, similarly to compilers, are specialized programs that are used to turn source code into machine code. But unlike compilers, interpreters read a program line-by-line and stop completely when it spots an error...
+				</p>
+				<img src="../Images/Programming.img4.png">
+		<h2>Syntax</h2>
+			<p>
+				In every programming language, syntax is the strict set of rules and allowed symbols that a programmer is allowed to use without the program crashing or executing incorrectly. Throughout the examples, you may have noticed that Python doesn't use semicolons; however C++ and Java do. Or you may have noticed that each programming language prints out a message differently.
+			</p>
+			<p>
+				If a programmer accidentally does a typo, forgets to put a semicolon if required, forgot to put quotations around a string, or forgot to declare a variable, the compiler or interpreter will throw out a <b>syntax error</b>, which means that the program was written incorrectly...
+			</p>
+			<example>Javascript</example>
+			<div class="programDiv">
+				<div>
+					<p>console.log(Hello World);</p>
+					<p>// Missing quotation marks</p>
+				</div>
+				<div>
+					<p>let x = 4</p>
+					<p>console.log(x + y)</p>
+					<p>// Forgot to declare y</p>
+				</div>
+				<div>
+					<p>function myFunction{</p>
+					<p></p>
+					<p></p>
+					<p>}</p>
+					<p>// Missing parantheses</p>
+				</div>
+			</div>
+		<h2>Types of Programming Languages</h2>
+			<p>
+				Throughout this article, there have been numerous examples of different programming languages like Javascript, Java, Python, C++, and C. However these five are not the only ones, there are hundreds more, some are PHP, C# (C sharp), Ruby, Rust, Swift, SQL, R, TypeScript, and many, many more.
+			</p>
+			<h3>Imperative Programming Languages</h3>
+				<p>
+					Imperative programming languages are those that change the state of the program itself through variables, loops, if-statements, functions. All of the examples shown in this article are imperative languages (C, C++, Java, Python, Javascript), however Ruby, R, C# also are imperative programming languages to.
+				</p>
+			<h3>Visual Programming Languages</h3>
+				<p>
+					Visual programming languages are those that instead of using text, use graphics like blocks, icons, or diagrams. The most known example of this is Scratch which is usually used to introduce concepts of programming...
+				</p>
+				<img src="../Images/Programming.img5.png">
+		<h2>Psuedocode</h2>
+			<p>
+				Psuedocode, or psuedocoding is a technique used in programming of mixing programming language and syntax with English or any other verbal language to help with constructing a step-by-step process of how the program should work...
+			</p>
+			<example>C++</example>
+			<div class="programDiv">
+				<div>
+					<p>#include < iostream ></p>
+					<p>using namespace std;</p>
+					<p></p>
+					<p>int main() {</p>
+					<p>/t int x = 12;</p>
+					<p>/t IF x is greater than 12 THEN</p>
+						<p>/t/t Call the function add() that adds three to x.</p>
+					<p>/t OR IF x is equal to 12 THEN</p>
+						<p>/t/t Call the function subtract() that subtracts two to x.</p>
+					<p>/t OTHERWISE </p>
+						<p>/t/t Call the function divide() that divides x in half.</p>
+				</div>
+			</div>
 		<script src="../Important/DigitalClock.js"></script>
+		<script src="../Important/ArticleJS/Programming.js"></script>
 	</body>
 </html>

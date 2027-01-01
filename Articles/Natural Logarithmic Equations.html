@@ -1,0 +1,89 @@
+<!DOCTYPE html> 
+<html>
+	<head>
+	</head>
+	<body> 
+		<h1>Natural Logarithmic Equations</h1>
+			<h2>Introduction</h2>
+				<p>
+					Natural logarithmic equations are mathematical equations that contain an unknown variable, commonly denoted as <i>x</i> or <i>y</i> and have a natural logarithm of a linear equation (though it could be another polynomial) within it...
+				</p>
+				<mathJax>
+					$$ \ln(3x + 4) = 5 $$
+				</mathJax>
+			<h2>Logarithms</h2>
+				<p>
+					A logarithm is an expression that tells which -nth power a <b>base</b> needs to be raised to reach a specific number...
+				</p>
+				<mathJax>
+					$$ \log_{\textcolor{red}{10}}(\textcolor{blue}{100}) = \textcolor{green}{2} \\ \\					\textcolor{red}{10}^{\textcolor{green}{2}} = \textcolor{blue}{100} $$
+				</mathJax>
+				<p>A natural logarithm is a special type of logarithm that has the base equal to <a href="Euler's%20Number.html" class="articleLink">Euler's number</a> and can be represented as log<sub>e</sub> or ln...</p>
+				<mathJax>
+					$$ \log_e(x) = 6 \ \ OR \ \ \ln(x) = 6$$
+					$$ x = e^6 $$
+				</mathJax>
+			<h2>Definition of a Natural Logarithm</h2>
+				<p>
+					The definition of a natural logarithm is an important rule when solving for the natural log of an unknown variable. It states...
+				</p>
+				<mathJax>
+					$$ \ln(x) = a &rarr; x = e^a $$
+				</mathJax>
+				<p>This means that when the natural logarithm of an unknown value (<i>x</i> as a placeholder) is equal to a single term, denoted as <i>a</i> then x equals Euler's number (e) to the power of a...</p>
+				<mathJax>
+					$$ \ln(x) = 4 &rarr; x = e^4 $$
+					$$ \ln(x) = 7 &rarr; x = e^7 $$
+					$$ \ln(x) = 125 &rarr; x = e^{125} $$
+					$$ \ln(x) = 752 &rarr; x = e^{752} $$
+				</mathJax>
+				<p>This can be proven since if you raise e to the power of both sides of the equation, you cancel out the natural logarithm...</p>
+				<mathJax>
+					$$ \ln(j) = 6 $$
+					$$ \rightarrow e^{\ln(j)} = e^6 $$
+					$$ \boxed{j = e^{6}}$$
+				</mathJax>
+			<h2>Solving Natural Logarithmic Equations</h2>
+				<p>
+					Now the method of solving a natural logarithmic equation can change depending on how the equation is written and what equation is inside the natural logarithm function.
+				</p>
+				<h3>Singular Term</h3>
+					<p>
+						When there is a singular term inside the natural logarithm function, use the definition of a natural logarithm to solve...
+					</p>
+					<mathJax>
+						$$ \ln(g) = 23 $$
+						$$ \boxed{g = e^{23}}$$
+					</mathJax>
+				<h3>Linear Equation</h3>
+					<p>
+						If there is a linear equation inside the natural logarithm function, then first apply the definition of a natural logarithm and solve algabraically...
+					</p>
+					<mathJax>
+						$$ \ln(3x + 5) = 40 $$
+						$$ \rightarrow e^{(\ln 3x + 5)} = e^{40} $$
+						$$ \rightarrow 3x + 5 = e^{40} $$
+						$$ \rightarrow 3x + 5 - 5 = e^{40} - 5 $$
+						$$ \rightarrow 3x = e^{40} - 5 $$
+						$$ \rightarrow \frac{3x}{3} = \frac{e^{40} - 5}{3} $$
+						$$ \boxed{x = \frac{e^{40} - 5}{3}}$$
+					</mathJax>
+				<h3>Other Terms Outside Natural Log</h3>
+					<p>
+						If there are other terms outside of the natural logarithm function, cancel them out first, then evaluate the expression inside the natural logarithm...
+					</p>
+					<mathJax>
+						$$ 3 \ln({-4x - 6}) - 5 = 19 $$
+						$$ \rightarrow 3 \ln({-4x - 6}) - 5 + 5 = 19 + 5$$
+						$$ \rightarrow 3 \ln({-4x - 6}) = 24 $$
+						$$ \rightarrow \frac{3 \ln({-4x - 6})}{3} = \frac{24}{3} $$
+						$$ \rightarrow \ln({-4x - 6}) = 8 $$
+						$$ \rightarrow e^{\ln({-4x - 6})} = e^8 $$
+						$$ \rightarrow -4x - 6 = e^8 $$
+						$$ \rightarrow -4x = e^8 + 6 $$
+						$$ \rightarrow \frac{-4x}{-4} = \frac{e^8 + 6}{-4} $$
+						$$ \boxed{x = -\frac{e^8 + 6}{4}} $$
+					</mathJax>
+		<script src="../Important/DigitalClock.js"></script>
+	</body>
+</html>

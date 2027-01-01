@@ -1,25 +1,38 @@
+@keyframes boing {
+	0% {
+		transform: scale(1.1);
+	}
+	
+	100% {
+		transform: scale(1);
+	}
+}
 
- 
+#factOfTheHour {
+	width: fit-content;
+	max-width: 70%;
+	margin: auto;
+}
 #searchInput {
-background-color: var(--SearchArticlesColor);
-color: var(--color);
-font-weight: var(--FontWeight);
-     width: 100%;
-     max-width: 600px;
-    	  	display: block;
-		margin-bottom: 20px;
-      		padding: 15px;
-  	    	font-size: 18px;
-      		border: 1px solid #ccc;
-     		 border-radius: 8px;
-		transition: 0.3 ease;
-    }
+	background-color: var(--SearchArticlesColor);
+	color: var(--color);
+	font-weight: var(--FontWeight);
+	width: 100%;
+	max-width: 600px;
+	display: block;
+	margin-bottom: 20px;
+	padding: 15px;
+	font-size: 18px;
+	border: 1px solid #ccc;
+	border-radius: 8px;
+	transition: 0.3 ease;
+}
 
-		    #searchInput:focus {
-    		  border-color: var(--SearchArticlesColor);
-   		   box-shadow: 0 0 5px rgba(0,123,255,0.3);
-   		   outline: none;
-    }
+#searchInput:focus {
+	border-color: var(--SearchArticlesColor);
+	box-shadow: 0 0 5px rgba(0,123,255,0.3);
+	outline: none;
+}
 
 .settingButton {
 	background: var(--ImageInvertButton);

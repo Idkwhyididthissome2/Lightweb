@@ -3,7 +3,6 @@
 	Latest Update: Version 12, 12/25/26
 */
 
-
 function defaultSettings(){
 	localStorage.clear();
 	console.log("E");
@@ -19,14 +18,20 @@ function defaultSettings(){
 	localStorage.setItem('calendarType', 'defaultCalendar');
 	localStorage.setItem('darkScreenFlashbangSetting', false);
 	localStorage.setItem("loginVerification", false);
+	
+	/* December Christmas Check */
+	if(monthNow == 11){
+		localStorage.setItem("theme", "christmasScreen");
+		localStorage.setItem("snowflakeToggle", true);
+	}
 	window.location.reload(true);
 }
 
-document.addEventListener("DOMContentLoaded", function(){
-	if(localStorage.length === 0){
-		clearLocalStorage();
-	}
-});
+
+if(localStorage.length <= 4){
+	defaultSettings();
+}
+
 
 if(clearLS){
 	clearLS.addEventListener("click", defaultSettings);

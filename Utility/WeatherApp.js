@@ -67,6 +67,8 @@ function getWeather() {
 	document.querySelectorAll("#safetyGuidelines p")[2].textContent = "Recommended Clothing: Light Jacket"
 	} else if(fahrenheit <= 54 && fahrenheit >= 32 || umbrellaNeeded == "Yes"){
 	document.querySelectorAll("#safetyGuidelines p")[2].textContent = "Recommended Clothing: Thick Jacket / Clothing"
+	} else {
+		document.querySelectorAll("#safetyGuidelines p")[2].textContent = "Recommended Clothing: Why are you outside?"
 	}
 	})
 	  

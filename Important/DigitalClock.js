@@ -2,11 +2,21 @@
 const path = window.location.pathname;
 const specialPages = [
 	"/LightwebHistory/LightwebHistory.html",
-	"/Settings.html",
 	"/index.html"
 ]
 const isSpecial = specialPages.some(page => path.includes(page));
 
+const meta1 = document.createElement("meta");
+const meta2 = document.createElement("meta");
+
+meta1.name = 'charset';
+meta1.content = 'UTF-8';
+
+meta2.name = "viewport";
+meta2.content = "width=device-width, initial-scale=1.0";
+
+document.head.appendChild(meta1);
+document.head.appendChild(meta2);
 
 let directoryLevel, directoryLevelA;
 let faviconNum, frameCount = 0, flashbangIntervalIndex;
@@ -30,7 +40,7 @@ if(path.includes("/index.html")){
 }
 directoryLevelA = ("../").repeat(directoryLevel);
 
-/* document.addEventListener('contextmenu', event => event.preventDefault());
+document.addEventListener('contextmenu', event => event.preventDefault());
 document.addEventListener('keydown', event => {
 	if (event.key === "F12" || event.keyCode === 123) {
 		event.preventDefault();
@@ -45,8 +55,6 @@ document.addEventListener('keydown', event => {
 		event.preventDefault();
 	}
 });
-
-*/
 
 
 
@@ -115,11 +123,12 @@ document.head.appendChild(mathJaxAPI);
 
 const articleTitle = document.createElement("title");
 const bre = document.createElement("br");
-
-// faviconImport.js
-const meta = document.createElement("meta");
-const meta2 = document.createElement("meta");
 const faviconEl = document.createElement("link");
+
+faviconEl.rel = "icon";
+faviconEl.type = "image/png";
+faviconEl.href = `${directoryLevelA}Important/Lightweb.icon.png`;
+document.head.appendChild(faviconEl);
 
 // localstorage.js
 let clearLS = document.getElementById("clear-local-storage-button");
@@ -133,7 +142,7 @@ const speakSetting = localStorage.getItem("customSpeakSetting");
 
 const linksArray = [
 	`${directoryLevelA}Important/JS/settingDialog.js`,
-	`${directoryLevelA}Important/JS/faviconImport.js`,
+	`${directoryLevelA}Important/JS/settingCogAppend.js`,
 	`${directoryLevelA}Important/JS/sizeAdjust.js`,	
 	`${directoryLevelA}Important/JS/cssLoad.js`,
 	`${directoryLevelA}Important/JS/classAppend.js`,
@@ -154,9 +163,16 @@ const linksArray = [
 ]
 
 
-setTimeout( () => {
+function settingDialogEl(){
 	if(!isSpecial){
-		const screenSettings = document.getElementById("settingDialog").querySelector("#ScreenSettings");
+		const dialog = document.getElementById("settingDialog");
+		const screenSettings = dialog?.querySelector("#ScreenSettings");
+		
+		if(screenSettings == null){
+			setTimeout(settingDialogEl, 60);
+			return;
+		}
+
 		const calendarSettings = document.getElementById("settingDialog").querySelector("#CalendarSettings");
 		const loadingSettings = document.getElementById("settingDialog").querySelector("#LoadingSettings");
 		const textSettings = document.getElementById("settingDialog").querySelector("#TextSettings");
@@ -197,7 +213,7 @@ setTimeout( () => {
 		toggleColorVomitButton = trippySettings.querySelector("#toggle-colorVomit-button");
 		toggleScramblerBtn = trippySettings.querySelector("#toggle-scrambler-button");
 	}
-}, 45);
+}
 
 
 const scriptContainer = document.createElement("div");
@@ -208,6 +224,11 @@ for(let i = 0; i < linksArray.length; i++){
 		script.src = linksArray[i];
 		script.async = false;
 		scriptContainer.appendChild(script);
+		if(i == 0){
+			setTimeout( () => {
+				settingDialogEl();
+			}, 80);
+		}
 	}, i * 35);
 }
 window.MathJax = {

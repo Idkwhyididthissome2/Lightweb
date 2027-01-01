@@ -1,13 +1,11 @@
-@import './LightwebThemes.css';
-
 body img{
   filter: none;
 }
 
 #SLT-EarthquakesFaults body.default {
   --bg: #dfa12f;
-  --text: #e9be72;
-  --border: #a4751d;
+  --text: #8b6218;
+  --border: #bc8724;
   --DigitalClockBackground: #a4751d;
 }
 
@@ -166,20 +164,11 @@ body img{
 	font-weight: bold;
 }
 
-#SLT-ChiRad body.default {
-	--bg: #ccffcc;
-	--text: #000;
-	font-family: "微軟正黑體", "Microsoft JhengHei",  Tahoma , Verdana , Arial , sans-serif;
-}
 
 #SLT-MLA body.default {
 	--bg: #fff;
 	--text: #000;
 	font-family: timesnewroman, serif;
-}
-
-#SLT-MLA body.default #MLADiv {
-
 }
 
 #SLT-MLA body.default p{
@@ -191,4 +180,35 @@ body img{
 	text-indent: 0.5in !important;
 	line-height: 2;
 	display: block;
+}
+
+#SLT-PROG body.default {
+	background: linear-gradient(to right, #000, #000045);
+	--text: #bbb;
+	--border: #888;
+	--DigitalClockBackground: #bbb;
+}
+
+#SLT-PROG {
+	--FontFamily: "Inconsolata", monospace;
+}
+
+#SLT-PROG .programDiv div {
+	padding: 25px;
+	min-height: 300px;
+	min-width: 400px;
+	border: 2px solid var(--border);
+	margin: auto;
+}
+
+
+#SLT-PROG .programDiv {
+	width: fit-content;
+	display: flex;
+	flex-direction: rows;
+	margin: auto;
+}
+
+#SLT-PROG .programDiv p {
+	white-space: pre;
 }

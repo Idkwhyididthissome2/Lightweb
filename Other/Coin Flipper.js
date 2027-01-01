@@ -20,7 +20,7 @@ flipBtn.addEventListener('click', function(){
 	let heads = 0, tails = 0;
 	
 	for(let i = 0; i < flipQuantity; i++){
-		if(Math.random() * 2 > 1){
+		if(Math.random() > 0.5){
 			heads++;
 		} else {
 			tails++;
